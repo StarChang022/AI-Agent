@@ -1,0 +1,1 @@
+[[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Storage/HIRATA-外網簽核系統規格說明.pdf]] 文件是我要報價的專案，請熟讀後整理成規格。
