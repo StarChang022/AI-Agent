@@ -1,0 +1,1436 @@
+{
+  "region": "US",
+  "name": "那斯達克 Nasdaq",
+  "symbol": "^IXIC",
+  "updatedAt": "2026-12-11",
+  "data": [
+    {
+      "date": "2026-01-02",
+      "close": 23235.63,
+      "change": -6.36,
+      "changePct": -0.03
+    },
+    {
+      "date": "2026-01-05",
+      "close": 23395.82,
+      "change": 160.19,
+      "changePct": 0.69
+    },
+    {
+      "date": "2026-01-06",
+      "close": 23547.17,
+      "change": 151.35,
+      "changePct": 0.65
+    },
+    {
+      "date": "2026-01-07",
+      "close": 23584.28,
+      "change": 37.11,
+      "changePct": 0.16
+    },
+    {
+      "date": "2026-01-08",
+      "close": 23480.02,
+      "change": -104.26,
+      "changePct": -0.44
+    },
+    {
+      "date": "2026-01-09",
+      "close": 23671.35,
+      "change": 191.33,
+      "changePct": 0.81
+    },
+    {
+      "date": "2026-01-12",
+      "close": 23733.9,
+      "change": 62.55,
+      "changePct": 0.26
+    },
+    {
+      "date": "2026-01-13",
+      "close": 23709.87,
+      "change": -24.03,
+      "changePct": -0.1
+    },
+    {
+      "date": "2026-01-14",
+      "close": 23471.75,
+      "change": -238.12,
+      "changePct": -1.0
+    },
+    {
+      "date": "2026-01-15",
+      "close": 23530.02,
+      "change": 58.27,
+      "changePct": 0.25
+    },
+    {
+      "date": "2026-01-16",
+      "close": 23515.39,
+      "change": -14.63,
+      "changePct": -0.06
+    },
+    {
+      "date": "2026-01-20",
+      "close": 22954.32,
+      "change": -561.07,
+      "changePct": -2.39
+    },
+    {
+      "date": "2026-01-21",
+      "close": 23224.82,
+      "change": 270.5,
+      "changePct": 1.18
+    },
+    {
+      "date": "2026-01-22",
+      "close": 23436.02,
+      "change": 211.2,
+      "changePct": 0.91
+    },
+    {
+      "date": "2026-01-23",
+      "close": 23501.24,
+      "change": 65.22,
+      "changePct": 0.28
+    },
+    {
+      "date": "2026-01-26",
+      "close": 23601.36,
+      "change": 100.12,
+      "changePct": 0.43
+    },
+    {
+      "date": "2026-01-27",
+      "close": 23817.1,
+      "change": 215.74,
+      "changePct": 0.91
+    },
+    {
+      "date": "2026-01-28",
+      "close": 23857.45,
+      "change": 40.35,
+      "changePct": 0.17
+    },
+    {
+      "date": "2026-01-29",
+      "close": 23685.12,
+      "change": -172.33,
+      "changePct": -0.72
+    },
+    {
+      "date": "2026-01-30",
+      "close": 23461.82,
+      "change": -223.3,
+      "changePct": -0.94
+    },
+    {
+      "date": "2026-02-02",
+      "close": 23592.11,
+      "change": 130.29,
+      "changePct": 0.56
+    },
+    {
+      "date": "2026-02-03",
+      "close": 23255.19,
+      "change": -336.92,
+      "changePct": -1.43
+    },
+    {
+      "date": "2026-02-04",
+      "close": 22904.58,
+      "change": -350.61,
+      "changePct": -1.51
+    },
+    {
+      "date": "2026-02-05",
+      "close": 22540.59,
+      "change": -363.99,
+      "changePct": -1.59
+    },
+    {
+      "date": "2026-02-06",
+      "close": 23031.21,
+      "change": 490.62,
+      "changePct": 2.18
+    },
+    {
+      "date": "2026-02-09",
+      "close": 23238.67,
+      "change": 207.46,
+      "changePct": 0.9
+    },
+    {
+      "date": "2026-02-10",
+      "close": 23102.47,
+      "change": -136.2,
+      "changePct": -0.59
+    },
+    {
+      "date": "2026-02-11",
+      "close": 23066.47,
+      "change": -36.0,
+      "changePct": -0.16
+    },
+    {
+      "date": "2026-02-12",
+      "close": 22597.15,
+      "change": -469.32,
+      "changePct": -2.03
+    },
+    {
+      "date": "2026-02-13",
+      "close": 22546.67,
+      "change": -50.48,
+      "changePct": -0.22
+    },
+    {
+      "date": "2026-02-17",
+      "close": 22578.38,
+      "change": 31.71,
+      "changePct": 0.14
+    },
+    {
+      "date": "2026-02-18",
+      "close": 22753.63,
+      "change": 175.25,
+      "changePct": 0.78
+    },
+    {
+      "date": "2026-02-19",
+      "close": 22682.73,
+      "change": -70.9,
+      "changePct": -0.31
+    },
+    {
+      "date": "2026-02-20",
+      "close": 22886.07,
+      "change": 203.34,
+      "changePct": 0.9
+    },
+    {
+      "date": "2026-02-23",
+      "close": 22627.27,
+      "change": -258.8,
+      "changePct": -1.13
+    },
+    {
+      "date": "2026-02-24",
+      "close": 22863.68,
+      "change": 236.41,
+      "changePct": 1.04
+    },
+    {
+      "date": "2026-02-25",
+      "close": 23152.08,
+      "change": 288.4,
+      "changePct": 1.26
+    },
+    {
+      "date": "2026-02-26",
+      "close": 22878.38,
+      "change": -273.7,
+      "changePct": -1.18
+    },
+    {
+      "date": "2026-02-27",
+      "close": 22668.21,
+      "change": -210.17,
+      "changePct": -0.92
+    },
+    {
+      "date": "2026-03-02",
+      "close": 22748.86,
+      "change": 80.65,
+      "changePct": 0.36
+    },
+    {
+      "date": "2026-03-03",
+      "close": 22516.69,
+      "change": -232.17,
+      "changePct": -1.02
+    },
+    {
+      "date": "2026-03-04",
+      "close": 22807.48,
+      "change": 290.79,
+      "changePct": 1.29
+    },
+    {
+      "date": "2026-03-05",
+      "close": 22748.99,
+      "change": -58.49,
+      "changePct": -0.26
+    },
+    {
+      "date": "2026-03-06",
+      "close": 22387.68,
+      "change": -361.31,
+      "changePct": -1.59
+    },
+    {
+      "date": "2026-03-09",
+      "close": 22695.95,
+      "change": 308.27,
+      "changePct": 1.38
+    },
+    {
+      "date": "2026-03-10",
+      "close": 22697.1,
+      "change": 1.15,
+      "changePct": 0.01
+    },
+    {
+      "date": "2026-03-11",
+      "close": 22716.13,
+      "change": 19.03,
+      "changePct": 0.08
+    },
+    {
+      "date": "2026-03-12",
+      "close": 22311.98,
+      "change": -404.15,
+      "changePct": -1.78
+    },
+    {
+      "date": "2026-03-13",
+      "close": 22105.36,
+      "change": -206.62,
+      "changePct": -0.93
+    },
+    {
+      "date": "2026-03-16",
+      "close": 22374.18,
+      "change": 268.82,
+      "changePct": 1.22
+    },
+    {
+      "date": "2026-03-17",
+      "close": 22479.53,
+      "change": 105.35,
+      "changePct": 0.47
+    },
+    {
+      "date": "2026-03-18",
+      "close": 22152.42,
+      "change": -327.11,
+      "changePct": -1.46
+    },
+    {
+      "date": "2026-03-19",
+      "close": 22090.69,
+      "change": -61.73,
+      "changePct": -0.28
+    },
+    {
+      "date": "2026-03-20",
+      "close": 21647.61,
+      "change": -443.08,
+      "changePct": -2.01
+    },
+    {
+      "date": "2026-03-23",
+      "close": 21946.76,
+      "change": 299.15,
+      "changePct": 1.38
+    },
+    {
+      "date": "2026-03-24",
+      "close": 21761.89,
+      "change": -184.87,
+      "changePct": -0.84
+    },
+    {
+      "date": "2026-03-25",
+      "close": 21929.82,
+      "change": 167.93,
+      "changePct": 0.77
+    },
+    {
+      "date": "2026-03-26",
+      "close": 21408.08,
+      "change": -521.74,
+      "changePct": -2.38
+    },
+    {
+      "date": "2026-03-27",
+      "close": 20948.36,
+      "change": -459.72,
+      "changePct": -2.15
+    },
+    {
+      "date": "2026-03-30",
+      "close": 20794.64,
+      "change": -153.72,
+      "changePct": -0.73
+    },
+    {
+      "date": "2026-03-31",
+      "close": 21590.63,
+      "change": 795.99,
+      "changePct": 3.83
+    },
+    {
+      "date": "2026-04-01",
+      "close": 21840.95,
+      "change": 250.32,
+      "changePct": 1.16
+    },
+    {
+      "date": "2026-04-02",
+      "close": 21879.18,
+      "change": 38.23,
+      "changePct": 0.18
+    },
+    {
+      "date": "2026-04-06",
+      "close": 21996.34,
+      "change": 117.16,
+      "changePct": 0.54
+    },
+    {
+      "date": "2026-04-07",
+      "close": 22017.85,
+      "change": 21.51,
+      "changePct": 0.1
+    },
+    {
+      "date": "2026-04-08",
+      "close": 22634.99,
+      "change": 617.14,
+      "changePct": 2.8
+    },
+    {
+      "date": "2026-04-09",
+      "close": 22822.42,
+      "change": 187.43,
+      "changePct": 0.83
+    },
+    {
+      "date": "2026-04-10",
+      "close": 22902.89,
+      "change": 80.47,
+      "changePct": 0.35
+    },
+    {
+      "date": "2026-04-13",
+      "close": 23183.74,
+      "change": 280.85,
+      "changePct": 1.23
+    },
+    {
+      "date": "2026-04-14",
+      "close": 23639.08,
+      "change": 455.34,
+      "changePct": 1.96
+    },
+    {
+      "date": "2026-04-15",
+      "close": 24016.02,
+      "change": 376.94,
+      "changePct": 1.59
+    },
+    {
+      "date": "2026-04-16",
+      "close": 24102.7,
+      "change": 86.68,
+      "changePct": 0.36
+    },
+    {
+      "date": "2026-04-17",
+      "close": 24468.48,
+      "change": 365.78,
+      "changePct": 1.52
+    },
+    {
+      "date": "2026-04-20",
+      "close": 24404.39,
+      "change": -64.09,
+      "changePct": -0.26
+    },
+    {
+      "date": "2026-04-21",
+      "close": 24259.96,
+      "change": -144.43,
+      "changePct": -0.59
+    },
+    {
+      "date": "2026-04-22",
+      "close": 24657.57,
+      "change": 397.61,
+      "changePct": 1.64
+    },
+    {
+      "date": "2026-04-23",
+      "close": 24438.5,
+      "change": -219.07,
+      "changePct": -0.89
+    },
+    {
+      "date": "2026-04-24",
+      "close": 24836.6,
+      "change": 398.1,
+      "changePct": 1.63
+    },
+    {
+      "date": "2026-04-27",
+      "close": 24887.1,
+      "change": 50.5,
+      "changePct": 0.2
+    },
+    {
+      "date": "2026-04-28",
+      "close": 24663.8,
+      "change": -223.3,
+      "changePct": -0.9
+    },
+    {
+      "date": "2026-04-29",
+      "close": 24673.24,
+      "change": 9.44,
+      "changePct": 0.04
+    },
+    {
+      "date": "2026-04-30",
+      "close": 24892.31,
+      "change": 219.07,
+      "changePct": 0.89
+    },
+    {
+      "date": "2026-05-01",
+      "close": 25114.44,
+      "change": 222.13,
+      "changePct": 0.89
+    },
+    {
+      "date": "2026-05-04",
+      "close": 25067.8,
+      "change": -46.64,
+      "changePct": -0.19
+    },
+    {
+      "date": "2026-05-05",
+      "close": 25326.13,
+      "change": 258.33,
+      "changePct": 1.03
+    },
+    {
+      "date": "2026-05-06",
+      "close": 25838.94,
+      "change": 512.81,
+      "changePct": 2.02
+    },
+    {
+      "date": "2026-05-07",
+      "close": 25806.2,
+      "change": -32.74,
+      "changePct": -0.13
+    },
+    {
+      "date": "2026-05-08",
+      "close": 26247.08,
+      "change": 440.88,
+      "changePct": 1.71
+    },
+    {
+      "date": "2026-05-11",
+      "close": 26274.13,
+      "change": 27.05,
+      "changePct": 0.1
+    },
+    {
+      "date": "2026-05-12",
+      "close": 26088.2,
+      "change": -185.93,
+      "changePct": -0.71
+    },
+    {
+      "date": "2026-05-13",
+      "close": 26402.34,
+      "change": 314.14,
+      "changePct": 1.2
+    },
+    {
+      "date": "2026-05-14",
+      "close": 26635.22,
+      "change": 232.88,
+      "changePct": 0.88
+    },
+    {
+      "date": "2026-05-15",
+      "close": 26225.14,
+      "change": -410.08,
+      "changePct": -1.54
+    },
+    {
+      "date": "2026-05-18",
+      "close": 26090.73,
+      "change": -134.41,
+      "changePct": -0.51
+    },
+    {
+      "date": "2026-05-19",
+      "close": 25870.71,
+      "change": -220.02,
+      "changePct": -0.84
+    },
+    {
+      "date": "2026-05-20",
+      "close": 26270.36,
+      "change": 399.65,
+      "changePct": 1.54
+    },
+    {
+      "date": "2026-05-21",
+      "close": 26293.1,
+      "change": 22.74,
+      "changePct": 0.09
+    },
+    {
+      "date": "2026-05-22",
+      "close": 26343.97,
+      "change": 50.87,
+      "changePct": 0.19
+    },
+    {
+      "date": "2026-05-26",
+      "close": 26656.18,
+      "change": 312.21,
+      "changePct": 1.19
+    },
+    {
+      "date": "2026-05-27",
+      "close": 26674.73,
+      "change": 18.55,
+      "changePct": 0.07
+    },
+    {
+      "date": "2026-05-28",
+      "close": 26917.47,
+      "change": 242.74,
+      "changePct": 0.91
+    },
+    {
+      "date": "2026-05-29",
+      "close": 26972.62,
+      "change": 55.15,
+      "changePct": 0.2
+    },
+    {
+      "date": "2026-06-01",
+      "close": 27086.81,
+      "change": 114.19,
+      "changePct": 0.42
+    },
+    {
+      "date": "2026-06-02",
+      "close": 27093.9,
+      "change": 7.09,
+      "changePct": 0.03
+    },
+    {
+      "date": "2026-06-03",
+      "close": 26853.98,
+      "change": -239.92,
+      "changePct": -0.89
+    },
+    {
+      "date": "2026-06-04",
+      "close": 26830.96,
+      "change": -23.02,
+      "changePct": -0.09
+    },
+    {
+      "date": "2026-06-05",
+      "close": 25709.43,
+      "change": -1121.53,
+      "changePct": -4.18
+    },
+    {
+      "date": "2026-06-08",
+      "close": 25929.66,
+      "change": 220.23,
+      "changePct": 0.86
+    },
+    {
+      "date": "2026-06-09",
+      "close": 25678.82,
+      "change": -250.84,
+      "changePct": -0.97
+    },
+    {
+      "date": "2026-06-10",
+      "close": 25169.5,
+      "change": -509.32,
+      "changePct": -1.98
+    },
+    {
+      "date": "2026-06-11",
+      "close": 25809.66,
+      "change": 640.16,
+      "changePct": 2.54
+    },
+    {
+      "date": "2026-06-12",
+      "close": 25888.84,
+      "change": 79.18,
+      "changePct": 0.31
+    },
+    {
+      "date": "2026-06-15",
+      "close": 26683.94,
+      "change": 795.1,
+      "changePct": 3.07
+    },
+    {
+      "date": "2026-06-16",
+      "close": 26376.34,
+      "change": -307.6,
+      "changePct": -1.15
+    },
+    {
+      "date": "2026-06-17",
+      "close": 26021.66,
+      "change": -354.68,
+      "changePct": -1.34
+    },
+    {
+      "date": "2026-06-18",
+      "close": 26517.93,
+      "change": 496.27,
+      "changePct": 1.91
+    },
+    {
+      "date": "2026-06-22",
+      "close": 26166.6,
+      "change": -351.33,
+      "changePct": -1.32
+    },
+    {
+      "date": "2026-06-23",
+      "close": 25587.04,
+      "change": -579.56,
+      "changePct": -2.21
+    },
+    {
+      "date": "2026-06-24",
+      "close": 25476.64,
+      "change": -110.4,
+      "changePct": -0.43
+    },
+    {
+      "date": "2026-06-25",
+      "close": 25358.6,
+      "change": -118.04,
+      "changePct": -0.46
+    },
+    {
+      "date": "2026-06-26",
+      "close": 25297.62,
+      "change": -60.98,
+      "changePct": -0.24
+    },
+    {
+      "date": "2026-06-29",
+      "close": 25820.14,
+      "change": 522.52,
+      "changePct": 2.07
+    },
+    {
+      "date": "2026-06-30",
+      "close": 26213.72,
+      "change": 393.58,
+      "changePct": 1.52
+    },
+    {
+      "date": "2026-07-01",
+      "close": 26040.03,
+      "change": -173.69,
+      "changePct": -0.66
+    },
+    {
+      "date": "2026-07-02",
+      "close": 25832.67,
+      "change": -207.36,
+      "changePct": -0.8
+    },
+    {
+      "date": "2026-07-06",
+      "close": 26121.16,
+      "change": 288.49,
+      "changePct": 1.12
+    },
+    {
+      "date": "2026-07-07",
+      "close": 25818.69,
+      "change": -302.47,
+      "changePct": -1.16
+    },
+    {
+      "date": "2026-07-08",
+      "close": 25870.65,
+      "change": 51.96,
+      "changePct": 0.2
+    },
+    {
+      "date": "2026-07-09",
+      "close": 26206.89,
+      "change": 336.24,
+      "changePct": 1.3
+    },
+    {
+      "date": "2026-07-10",
+      "close": 26281.61,
+      "change": 74.72,
+      "changePct": 0.29
+    },
+    {
+      "date": "2026-07-13",
+      "close": 25873.18,
+      "change": -408.43,
+      "changePct": -1.55
+    },
+    {
+      "date": "2026-07-14",
+      "close": 26107.01,
+      "change": 233.83,
+      "changePct": 0.9
+    },
+    {
+      "date": "2026-07-15",
+      "close": 26269.23,
+      "change": 162.22,
+      "changePct": 0.62
+    },
+    {
+      "date": "2026-07-16",
+      "close": 25881.95,
+      "change": -387.28,
+      "changePct": -1.47
+    },
+    {
+      "date": "2026-07-17",
+      "close": 25520.24,
+      "change": -361.71,
+      "changePct": -1.4
+    },
+    {
+      "date": "2026-07-20",
+      "close": 25508.07,
+      "change": -12.17,
+      "changePct": -0.05
+    },
+    {
+      "date": "2026-07-21",
+      "close": 25837.21,
+      "change": 329.14,
+      "changePct": 1.29
+    },
+    {
+      "date": "2026-07-22",
+      "close": 25690.9,
+      "change": -146.31,
+      "changePct": -0.57
+    },
+    {
+      "date": "2026-07-23",
+      "close": 25137.69,
+      "change": -553.21,
+      "changePct": -2.15
+    },
+    {
+      "date": "2026-07-24",
+      "close": 24975.82,
+      "change": -161.87,
+      "changePct": -0.64
+    },
+    {
+      "date": "2026-07-27",
+      "close": 24932.08,
+      "change": -43.74,
+      "changePct": -0.18
+    },
+    {
+      "date": "2026-07-28",
+      "close": 24876.91,
+      "change": -55.17,
+      "changePct": -0.22
+    },
+    {
+      "date": "2026-07-29",
+      "close": 24442.94,
+      "change": -433.97,
+      "changePct": -1.74
+    },
+    {
+      "date": "2026-07-30",
+      "close": 25122.18,
+      "change": 679.24,
+      "changePct": 2.78
+    },
+    {
+      "date": "2026-07-31",
+      "close": 25373.85,
+      "change": 251.67,
+      "changePct": 1.0
+    },
+    {
+      "date": "2026-08-03",
+      "close": 25913.9,
+      "change": 540.05,
+      "changePct": 2.13
+    },
+    {
+      "date": "2026-08-04",
+      "close": 26584.99,
+      "change": 671.09,
+      "changePct": 2.59
+    },
+    {
+      "date": "2026-08-05",
+      "close": 26363.44,
+      "change": -221.55,
+      "changePct": -0.83
+    },
+    {
+      "date": "2026-08-06",
+      "close": 26348.35,
+      "change": -15.09,
+      "changePct": -0.06
+    },
+    {
+      "date": "2026-08-07",
+      "close": 26690.62,
+      "change": 342.27,
+      "changePct": 1.3
+    },
+    {
+      "date": "2026-08-10",
+      "close": 26605.36,
+      "change": -85.26,
+      "changePct": -0.32
+    },
+    {
+      "date": "2026-08-11",
+      "close": 26445.45,
+      "change": -159.91,
+      "changePct": -0.6
+    },
+    {
+      "date": "2026-08-12",
+      "close": 26588.49,
+      "change": 143.04,
+      "changePct": 0.54
+    },
+    {
+      "date": "2026-08-13",
+      "close": 26803.03,
+      "change": 214.54,
+      "changePct": 0.81
+    },
+    {
+      "date": "2026-08-14",
+      "close": 26729.16,
+      "change": -73.87,
+      "changePct": -0.28
+    },
+    {
+      "date": "2026-08-17",
+      "close": 26644.91,
+      "change": -84.25,
+      "changePct": -0.32
+    },
+    {
+      "date": "2026-08-18",
+      "close": 26289.71,
+      "change": -355.2,
+      "changePct": -1.33
+    },
+    {
+      "date": "2026-08-19",
+      "close": 26331.09,
+      "change": 41.38,
+      "changePct": 0.16
+    },
+    {
+      "date": "2026-08-20",
+      "close": 26067.17,
+      "change": -263.92,
+      "changePct": -1.0
+    },
+    {
+      "date": "2026-08-21",
+      "close": 26180.46,
+      "change": 113.29,
+      "changePct": 0.43
+    },
+    {
+      "date": "2026-08-24",
+      "close": 25980.19,
+      "change": -200.27,
+      "changePct": -0.76
+    },
+    {
+      "date": "2026-08-25",
+      "close": 26151.3,
+      "change": 171.11,
+      "changePct": 0.66
+    },
+    {
+      "date": "2026-08-26",
+      "close": 26130.2,
+      "change": -21.1,
+      "changePct": -0.08
+    },
+    {
+      "date": "2026-08-27",
+      "close": 26541.35,
+      "change": 411.15,
+      "changePct": 1.57
+    },
+    {
+      "date": "2026-08-28",
+      "close": 26402.42,
+      "change": -138.93,
+      "changePct": -0.52
+    },
+    {
+      "date": "2026-08-31",
+      "close": 26370.89,
+      "change": -31.53,
+      "changePct": -0.12
+    },
+    {
+      "date": "2026-09-01",
+      "close": 26099.77,
+      "change": -271.12,
+      "changePct": -1.03
+    },
+    {
+      "date": "2026-09-02",
+      "close": 26217.83,
+      "change": 118.06,
+      "changePct": 0.45
+    },
+    {
+      "date": "2026-09-03",
+      "close": 26584.06,
+      "change": 366.23,
+      "changePct": 1.4
+    },
+    {
+      "date": "2026-09-04",
+      "close": 26506.99,
+      "change": -77.07,
+      "changePct": -0.29
+    },
+    {
+      "date": "2026-09-08",
+      "close": 26421.41,
+      "change": -85.58,
+      "changePct": -0.32
+    },
+    {
+      "date": "2026-09-09",
+      "close": 26253.34,
+      "change": -168.07,
+      "changePct": -0.64
+    },
+    {
+      "date": "2026-09-10",
+      "close": 26081.72,
+      "change": -171.62,
+      "changePct": -0.65
+    },
+    {
+      "date": "2026-09-11",
+      "close": 26333.04,
+      "change": 251.32,
+      "changePct": 0.96
+    },
+    {
+      "date": "2026-09-14",
+      "close": 26186.41,
+      "change": -146.63,
+      "changePct": -0.56
+    },
+    {
+      "date": "2026-09-15",
+      "close": 25981.57,
+      "change": -204.84,
+      "changePct": -0.78
+    },
+    {
+      "date": "2026-09-16",
+      "close": 25978.43,
+      "change": -3.14,
+      "changePct": -0.01
+    },
+    {
+      "date": "2026-09-17",
+      "close": 26418.3,
+      "change": 439.87,
+      "changePct": 1.69
+    },
+    {
+      "date": "2026-09-18",
+      "close": 26522.54,
+      "change": 104.24,
+      "changePct": 0.39
+    },
+    {
+      "date": "2026-09-21",
+      "close": 27122.09,
+      "change": 599.55,
+      "changePct": 2.26
+    },
+    {
+      "date": "2026-09-22",
+      "close": 27244.28,
+      "change": 122.19,
+      "changePct": 0.45
+    },
+    {
+      "date": "2026-09-23",
+      "close": 26936.04,
+      "change": -308.24,
+      "changePct": -1.13
+    },
+    {
+      "date": "2026-09-24",
+      "close": 26939.37,
+      "change": 3.33,
+      "changePct": 0.01
+    },
+    {
+      "date": "2026-09-25",
+      "close": 27068.72,
+      "change": 129.35,
+      "changePct": 0.48
+    },
+    {
+      "date": "2026-09-28",
+      "close": 26820.38,
+      "change": -248.34,
+      "changePct": -0.92
+    },
+    {
+      "date": "2026-09-29",
+      "close": 26797.54,
+      "change": -22.84,
+      "changePct": -0.09
+    },
+    {
+      "date": "2026-09-30",
+      "close": 26861.06,
+      "change": 63.52,
+      "changePct": 0.24
+    },
+    {
+      "date": "2026-10-01",
+      "close": 26871.6,
+      "change": 10.54,
+      "changePct": 0.04
+    },
+    {
+      "date": "2026-10-02",
+      "close": 27190.86,
+      "change": 319.26,
+      "changePct": 1.19
+    },
+    {
+      "date": "2026-10-05",
+      "close": 27477.31,
+      "change": 286.45,
+      "changePct": 1.05
+    },
+    {
+      "date": "2026-10-06",
+      "close": 27599.79,
+      "change": 122.48,
+      "changePct": 0.45
+    },
+    {
+      "date": "2026-10-07",
+      "close": 27538.69,
+      "change": -61.1,
+      "changePct": -0.22
+    },
+    {
+      "date": "2026-10-08",
+      "close": 27193.34,
+      "change": -345.35,
+      "changePct": -1.25
+    },
+    {
+      "date": "2026-10-09",
+      "close": 27366.17,
+      "change": 172.83,
+      "changePct": 0.64
+    },
+    {
+      "date": "2026-10-12",
+      "close": 27245.9,
+      "change": -120.27,
+      "changePct": -0.44
+    },
+    {
+      "date": "2026-10-13",
+      "close": 27204.38,
+      "change": -41.52,
+      "changePct": -0.15
+    },
+    {
+      "date": "2026-10-14",
+      "close": 26692.87,
+      "change": -511.51,
+      "changePct": -1.88
+    },
+    {
+      "date": "2026-10-15",
+      "close": 26713.03,
+      "change": 20.16,
+      "changePct": 0.08
+    },
+    {
+      "date": "2026-10-16",
+      "close": 26140.03,
+      "change": -573.0,
+      "changePct": -2.15
+    },
+    {
+      "date": "2026-10-19",
+      "close": 26430.89,
+      "change": 290.86,
+      "changePct": 1.11
+    },
+    {
+      "date": "2026-10-20",
+      "close": 26424.82,
+      "change": -6.07,
+      "changePct": -0.02
+    },
+    {
+      "date": "2026-10-21",
+      "close": 26702.86,
+      "change": 278.04,
+      "changePct": 1.05
+    },
+    {
+      "date": "2026-10-22",
+      "close": 26008.86,
+      "change": -694.0,
+      "changePct": -2.6
+    },
+    {
+      "date": "2026-10-23",
+      "close": 25955.34,
+      "change": -53.52,
+      "changePct": -0.21
+    },
+    {
+      "date": "2026-10-26",
+      "close": 26169.38,
+      "change": 214.04,
+      "changePct": 0.82
+    },
+    {
+      "date": "2026-10-27",
+      "close": 26477.81,
+      "change": 308.43,
+      "changePct": 1.18
+    },
+    {
+      "date": "2026-10-28",
+      "close": 26549.85,
+      "change": 72.04,
+      "changePct": 0.27
+    },
+    {
+      "date": "2026-10-29",
+      "close": 26184.72,
+      "change": -365.13,
+      "changePct": -1.38
+    },
+    {
+      "date": "2026-10-30",
+      "close": 25437.0,
+      "change": -747.72,
+      "changePct": -2.86
+    },
+    {
+      "date": "2026-11-02",
+      "close": 25164.31,
+      "change": -272.69,
+      "changePct": -1.07
+    },
+    {
+      "date": "2026-11-03",
+      "close": 25372.01,
+      "change": 207.7,
+      "changePct": 0.83
+    },
+    {
+      "date": "2026-11-04",
+      "close": 25736.51,
+      "change": 364.5,
+      "changePct": 1.44
+    },
+    {
+      "date": "2026-11-05",
+      "close": 24315.0,
+      "change": -1421.51,
+      "changePct": -5.52
+    },
+    {
+      "date": "2026-11-06",
+      "close": 24579.43,
+      "change": 264.43,
+      "changePct": 1.09
+    },
+    {
+      "date": "2026-11-09",
+      "close": 25253.14,
+      "change": 673.71,
+      "changePct": 2.74
+    },
+    {
+      "date": "2026-11-10",
+      "close": 25065.87,
+      "change": -187.27,
+      "changePct": -0.74
+    },
+    {
+      "date": "2026-11-11",
+      "close": 25466.19,
+      "change": 400.32,
+      "changePct": 1.6
+    },
+    {
+      "date": "2026-11-12",
+      "close": 25366.09,
+      "change": -100.1,
+      "changePct": -0.39
+    },
+    {
+      "date": "2026-11-13",
+      "close": 25136.27,
+      "change": -229.82,
+      "changePct": -0.91
+    },
+    {
+      "date": "2026-11-16",
+      "close": 24509.76,
+      "change": -626.51,
+      "changePct": -2.49
+    },
+    {
+      "date": "2026-11-17",
+      "close": 24328.38,
+      "change": -181.38,
+      "changePct": -0.74
+    },
+    {
+      "date": "2026-11-18",
+      "close": 24429.88,
+      "change": 101.5,
+      "changePct": 0.42
+    },
+    {
+      "date": "2026-11-19",
+      "close": 23879.2,
+      "change": -550.68,
+      "changePct": -2.25
+    },
+    {
+      "date": "2026-11-20",
+      "close": 22617.73,
+      "change": -1261.47,
+      "changePct": -5.28
+    },
+    {
+      "date": "2026-11-23",
+      "close": 24089.56,
+      "change": 1471.83,
+      "changePct": 6.51
+    },
+    {
+      "date": "2026-11-24",
+      "close": 23733.54,
+      "change": -356.02,
+      "changePct": -1.48
+    },
+    {
+      "date": "2026-11-25",
+      "close": 23585.8,
+      "change": -147.74,
+      "changePct": -0.62
+    },
+    {
+      "date": "2026-11-27",
+      "close": 24129.5,
+      "change": 543.7,
+      "changePct": 2.31
+    },
+    {
+      "date": "2026-11-30",
+      "close": 24479.21,
+      "change": 349.71,
+      "changePct": 1.45
+    },
+    {
+      "date": "2026-12-01",
+      "close": 24800.05,
+      "change": 320.84,
+      "changePct": 1.31
+    },
+    {
+      "date": "2026-12-02",
+      "close": 24689.01,
+      "change": -111.04,
+      "changePct": -0.45
+    },
+    {
+      "date": "2026-12-03",
+      "close": 24773.02,
+      "change": 84.01,
+      "changePct": 0.34
+    },
+    {
+      "date": "2026-12-04",
+      "close": 24186.78,
+      "change": -586.24,
+      "changePct": -2.37
+    },
+    {
+      "date": "2026-12-07",
+      "close": 23826.04,
+      "change": -360.74,
+      "changePct": -1.49
+    },
+    {
+      "date": "2026-12-08",
+      "close": 24026.11,
+      "change": 200.07,
+      "changePct": 0.84
+    },
+    {
+      "date": "2026-12-09",
+      "close": 24063.38,
+      "change": 37.27,
+      "changePct": 0.16
+    },
+    {
+      "date": "2026-12-10",
+      "close": 23334.34,
+      "change": -729.04,
+      "changePct": -3.03
+    },
+    {
+      "date": "2026-12-11",
+      "close": 23587.96,
+      "change": 253.62,
+      "changePct": 1.09
+    }
+  ]
+}

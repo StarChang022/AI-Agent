@@ -5,7 +5,7 @@
 1. 熟讀 `# PlayPlus 普魯士國際` 認識我們團隊。
 2. 熟讀 `# 檔案` 裡面的 **想法** 理解這次要報價的專案。
 3. 熟讀 `# 格式` 的格式和 `# 檔案` 裡面的 **範例** 以確認文件該怎麼寫。
-4. 將結果產出於 `# 檔案` 裡面的 **結果** 所指定的檔案。
+4. 將結果產出於 `# 檔案` 裡面的 **結果** 所指定的檔案。撰寫規格時請遵守 `# 額外規範` 的規則。
 
 <!-- ---------- 分隔線 ---------- -->
 
@@ -13,7 +13,7 @@
 
 - **想法** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Storage/Input.md]]
 - **結果** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Storage/Specifications.csv]]
-- **範例** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Storage/Quotation_Templates/3C_Bidding.csv)]]
+- **範例** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Storage/Quotation_Templates/Template.csv)]]
 
 # 格式
 
@@ -23,6 +23,12 @@
 - **項目名稱** : 規格項目的名稱，盡量簡短。
 - **說明** : 說明規格項目，盡量以「簡述」加上「條列式」撰寫。其中「條列式」部分可以寫項目重點，也可以寫操作動作（例如新增刪除編輯）。
 - **分類** : 分為「頁面／後台／系統／-」。頁面意指前台頁面；後台意指管理者後台；系統意指不是頁面也不是後台的邏輯規則或串接功能；Dash則指無法歸屬於以上分類的。
+
+# 額外規範
+
+1. 盡量精簡說明內容，報價單不適合撰寫太長篇幅。
+2. 如果規格與 `# 檔案` 裡面的 **範例** 相差不遠，直接套用範例的文字即可。
+3. 不需要寫上 UX 如何呈現，我只要在報價單裡面表達會有哪些規格。
 
 <!-- ---------- 分隔線 ---------- -->
 
