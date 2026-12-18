@@ -13,7 +13,7 @@
 
 - **想法** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Storage/Input.md]]
 - **結果** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Storage/Specifications.csv]]
-- **範例** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Storage/Quotation_Templates/Template.csv)]]
+- **範例** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Projects/00_Resources/Quotation_Templates/Template.csv)]]
 
 # 格式
 
