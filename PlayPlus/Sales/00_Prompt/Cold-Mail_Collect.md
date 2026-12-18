@@ -9,7 +9,7 @@
 
 ## 檔案
 
-- **名單原始資料** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Sales/00_Storage/Output_markdown.md]]
+- **名單原始資料** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Sales/00_Storage/Input.md]]
 - **API** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Company/00_Parameters/eternal-skyline-494002-j8-3f254f10fed6.json]]
 - **Google-Sheet** : [Cold Call & Mail](https://docs.google.com/spreadsheets/d/14H99Ks5UFbdNnM9OoNQ2XWoVz4UHyp2QK0GiIym_1pE/edit?gid=1437198672#gid=1437198672)
 - **名單格式** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/PlayPlus/Sales/00_Parameters/List-Format.md]]
