@@ -2,7 +2,7 @@
   "region": "HK",
   "name": "恒生指數 HSI",
   "symbol": "^HSI",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-02",
@@ -1413,6 +1413,30 @@
       "close": 22332.37,
       "change": 104.96,
       "changePct": 0.47
+    },
+    {
+      "date": "2026-12-15",
+      "close": 22126.36,
+      "change": -206.01,
+      "changePct": -0.92
+    },
+    {
+      "date": "2026-12-16",
+      "close": 21956.81,
+      "change": -169.55,
+      "changePct": -0.77
+    },
+    {
+      "date": "2026-12-17",
+      "close": 21872.67,
+      "change": -84.14,
+      "changePct": -0.38
+    },
+    {
+      "date": "2026-12-18",
+      "close": 22006.64,
+      "change": 133.97,
+      "changePct": 0.61
     }
   ]
 }

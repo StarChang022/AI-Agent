@@ -1,0 +1,758 @@
+[
+  {
+    "date": "2020-01-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 955609000,
+    "revenue_month": 12,
+    "revenue_year": 2019,
+    "create_time": ""
+  },
+  {
+    "date": "2020-02-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 912202000,
+    "revenue_month": 1,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-03-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1015751000,
+    "revenue_month": 2,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-04-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1003590000,
+    "revenue_month": 3,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-05-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1018592000,
+    "revenue_month": 4,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-06-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1037466000,
+    "revenue_month": 5,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-07-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1037488000,
+    "revenue_month": 6,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-08-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1043456000,
+    "revenue_month": 7,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-09-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 962987000,
+    "revenue_month": 8,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-10-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 950116000,
+    "revenue_month": 9,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-11-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 994117000,
+    "revenue_month": 10,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2020-12-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 981027000,
+    "revenue_month": 11,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2021-01-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 977908000,
+    "revenue_month": 12,
+    "revenue_year": 2020,
+    "create_time": ""
+  },
+  {
+    "date": "2021-02-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1010103000,
+    "revenue_month": 1,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-03-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 969599000,
+    "revenue_month": 2,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-04-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 973944000,
+    "revenue_month": 3,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-05-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 956367000,
+    "revenue_month": 4,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-06-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 936864000,
+    "revenue_month": 5,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-07-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 964212000,
+    "revenue_month": 6,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-08-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1071181000,
+    "revenue_month": 7,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-09-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1066663000,
+    "revenue_month": 8,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-10-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1038129000,
+    "revenue_month": 9,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-11-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1050081000,
+    "revenue_month": 10,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2021-12-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1059144000,
+    "revenue_month": 11,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2022-01-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1070027000,
+    "revenue_month": 12,
+    "revenue_year": 2021,
+    "create_time": ""
+  },
+  {
+    "date": "2022-02-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1238250000,
+    "revenue_month": 1,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-03-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1195792000,
+    "revenue_month": 2,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-04-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1304362000,
+    "revenue_month": 3,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-05-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1330852000,
+    "revenue_month": 4,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-06-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1355576000,
+    "revenue_month": 5,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-07-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1363622000,
+    "revenue_month": 6,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-08-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1382833000,
+    "revenue_month": 7,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-09-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1394766000,
+    "revenue_month": 8,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-10-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1426670000,
+    "revenue_month": 9,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-11-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1518581000,
+    "revenue_month": 10,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2022-12-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1495202000,
+    "revenue_month": 11,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2023-01-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1386457000,
+    "revenue_month": 12,
+    "revenue_year": 2022,
+    "create_time": ""
+  },
+  {
+    "date": "2023-02-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1124830000,
+    "revenue_month": 1,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-03-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1278642000,
+    "revenue_month": 2,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-04-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1359768000,
+    "revenue_month": 3,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-05-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1133745000,
+    "revenue_month": 4,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-06-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1132300000,
+    "revenue_month": 5,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-07-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1372908000,
+    "revenue_month": 6,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-08-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1179513000,
+    "revenue_month": 7,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-09-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1200510000,
+    "revenue_month": 8,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-10-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1247826000,
+    "revenue_month": 9,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-11-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1093137000,
+    "revenue_month": 10,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2023-12-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1346020000,
+    "revenue_month": 11,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2024-01-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1407034000,
+    "revenue_month": 12,
+    "revenue_year": 2023,
+    "create_time": ""
+  },
+  {
+    "date": "2024-02-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1019155000,
+    "revenue_month": 1,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-03-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 967015000,
+    "revenue_month": 2,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-04-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1043251000,
+    "revenue_month": 3,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-05-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1030467000,
+    "revenue_month": 4,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-06-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1046765000,
+    "revenue_month": 5,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-07-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1147783000,
+    "revenue_month": 6,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-08-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1021061000,
+    "revenue_month": 7,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-09-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1007680000,
+    "revenue_month": 8,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-10-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1021364000,
+    "revenue_month": 9,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-11-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 974107000,
+    "revenue_month": 10,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2024-12-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1063658000,
+    "revenue_month": 11,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2025-01-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1079328000,
+    "revenue_month": 12,
+    "revenue_year": 2024,
+    "create_time": ""
+  },
+  {
+    "date": "2025-02-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 914522000,
+    "revenue_month": 1,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-03-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1039797000,
+    "revenue_month": 2,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-04-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1030059000,
+    "revenue_month": 3,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-05-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1024677000,
+    "revenue_month": 4,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-06-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 978557000,
+    "revenue_month": 5,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-07-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 989472000,
+    "revenue_month": 6,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-08-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1011902000,
+    "revenue_month": 7,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-09-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1030234000,
+    "revenue_month": 8,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-10-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1046332000,
+    "revenue_month": 9,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-11-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1065711000,
+    "revenue_month": 10,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2025-12-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1082448000,
+    "revenue_month": 11,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2026-01-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1120582000,
+    "revenue_month": 12,
+    "revenue_year": 2025,
+    "create_time": ""
+  },
+  {
+    "date": "2026-02-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1115282000,
+    "revenue_month": 1,
+    "revenue_year": 2026,
+    "create_time": ""
+  },
+  {
+    "date": "2026-03-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1000930000,
+    "revenue_month": 2,
+    "revenue_year": 2026,
+    "create_time": "2026-04-21"
+  },
+  {
+    "date": "2026-04-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1192555000,
+    "revenue_month": 3,
+    "revenue_year": 2026,
+    "create_time": "2026-04-21"
+  },
+  {
+    "date": "2026-05-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1168448000,
+    "revenue_month": 4,
+    "revenue_year": 2026,
+    "create_time": "2026-05-07"
+  },
+  {
+    "date": "2026-06-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1217609000,
+    "revenue_month": 5,
+    "revenue_year": 2026,
+    "create_time": "2026-06-08"
+  },
+  {
+    "date": "2026-07-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1224081000,
+    "revenue_month": 6,
+    "revenue_year": 2026,
+    "create_time": "2026-07-09"
+  },
+  {
+    "date": "2026-08-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1303041000,
+    "revenue_month": 7,
+    "revenue_year": 2026,
+    "create_time": "2026-08-07"
+  },
+  {
+    "date": "2026-09-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1331863000,
+    "revenue_month": 8,
+    "revenue_year": 2026,
+    "create_time": "2026-09-08"
+  },
+  {
+    "date": "2026-10-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1349479000,
+    "revenue_month": 9,
+    "revenue_year": 2026,
+    "create_time": "2026-10-12"
+  },
+  {
+    "date": "2026-11-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1373094000,
+    "revenue_month": 10,
+    "revenue_year": 2026,
+    "create_time": "2026-11-06"
+  },
+  {
+    "date": "2026-12-01",
+    "stock_id": "3532",
+    "country": "Taiwan",
+    "revenue": 1428449000,
+    "revenue_month": 11,
+    "revenue_year": 2026,
+    "create_time": "2026-12-08"
+  }
+]

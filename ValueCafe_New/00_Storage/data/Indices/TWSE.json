@@ -2,7 +2,7 @@
   "region": "TW",
   "name": "台股加權指數 TWSE",
   "symbol": "^TWII",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-02",
@@ -1377,6 +1377,30 @@
       "close": 37028.17,
       "change": 213.78,
       "changePct": 0.58
+    },
+    {
+      "date": "2026-12-15",
+      "close": 36102.06,
+      "change": -926.11,
+      "changePct": -2.5
+    },
+    {
+      "date": "2026-12-16",
+      "close": 36866.52,
+      "change": 764.46,
+      "changePct": 2.12
+    },
+    {
+      "date": "2026-12-17",
+      "close": 38267.23,
+      "change": 1400.71,
+      "changePct": 3.8
+    },
+    {
+      "date": "2026-12-18",
+      "close": 38437.38,
+      "change": 170.15,
+      "changePct": 0.44
     }
   ]
 }

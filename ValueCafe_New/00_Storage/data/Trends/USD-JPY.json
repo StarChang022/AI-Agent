@@ -3,7 +3,7 @@
   "name": "日圓匯率 (USD/JPY)",
   "symbol": "JPY=X",
   "unit": "JPY",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-02",
@@ -1480,6 +1480,36 @@
       "close": 161.56,
       "change": 0.47,
       "changePct": 0.29
+    },
+    {
+      "date": "2026-12-14",
+      "close": 161.41,
+      "change": -0.15,
+      "changePct": -0.09
+    },
+    {
+      "date": "2026-12-15",
+      "close": 161.76,
+      "change": 0.35,
+      "changePct": 0.22
+    },
+    {
+      "date": "2026-12-16",
+      "close": 161.79,
+      "change": 0.03,
+      "changePct": 0.02
+    },
+    {
+      "date": "2026-12-17",
+      "close": 162.14,
+      "change": 0.35,
+      "changePct": 0.22
+    },
+    {
+      "date": "2026-12-18",
+      "close": 161.5,
+      "change": -0.64,
+      "changePct": -0.39
     }
   ]
 }

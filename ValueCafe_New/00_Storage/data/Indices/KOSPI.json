@@ -2,7 +2,7 @@
   "region": "KR",
   "name": "南韓綜合指數 KOSPI",
   "symbol": "^KS11",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-02",
@@ -1401,6 +1401,30 @@
       "close": 5131.24,
       "change": 66.92,
       "changePct": 1.32
+    },
+    {
+      "date": "2026-12-15",
+      "close": 5010.04,
+      "change": -121.2,
+      "changePct": -2.36
+    },
+    {
+      "date": "2026-12-16",
+      "close": 5039.69,
+      "change": 29.65,
+      "changePct": 0.59
+    },
+    {
+      "date": "2026-12-17",
+      "close": 5153.66,
+      "change": 113.97,
+      "changePct": 2.26
+    },
+    {
+      "date": "2026-12-18",
+      "close": 5150.48,
+      "change": -3.18,
+      "changePct": -0.06
     }
   ]
 }

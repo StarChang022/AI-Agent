@@ -2,7 +2,7 @@
   "region": "US",
   "name": "那斯達克 Nasdaq",
   "symbol": "^IXIC",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-02",
@@ -1431,6 +1431,36 @@
       "close": 23587.96,
       "change": 253.62,
       "changePct": 1.09
+    },
+    {
+      "date": "2026-12-14",
+      "close": 23308.75,
+      "change": -279.21,
+      "changePct": -1.18
+    },
+    {
+      "date": "2026-12-15",
+      "close": 23106.43,
+      "change": -202.32,
+      "changePct": -0.87
+    },
+    {
+      "date": "2026-12-16",
+      "close": 23448.5,
+      "change": 342.07,
+      "changePct": 1.48
+    },
+    {
+      "date": "2026-12-17",
+      "close": 24420.18,
+      "change": 971.68,
+      "changePct": 4.14
+    },
+    {
+      "date": "2026-12-18",
+      "close": 24888.18,
+      "change": 468.0,
+      "changePct": 1.92
     }
   ]
 }

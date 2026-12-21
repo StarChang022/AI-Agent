@@ -25,7 +25,7 @@ import requests
 # ──────────────────────────────────────────────
 # 路徑與資料集設定
 # ──────────────────────────────────────────────
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parents[2]
 DATA_DIR = BASE_DIR / "00_Storage" / "data"
 INDICES_DIR = DATA_DIR / "Indices"
 TRENDS_DIR = DATA_DIR / "Trends"

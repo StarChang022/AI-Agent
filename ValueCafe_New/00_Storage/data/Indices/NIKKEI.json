@@ -2,7 +2,7 @@
   "region": "JP",
   "name": "日經指數 NIKKEI",
   "symbol": "^N225",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-05",
@@ -1383,6 +1383,30 @@
       "close": 58683.56,
       "change": 1118.95,
       "changePct": 1.94
+    },
+    {
+      "date": "2026-12-15",
+      "close": 58198.21,
+      "change": -485.35,
+      "changePct": -0.83
+    },
+    {
+      "date": "2026-12-16",
+      "close": 58033.11,
+      "change": -165.1,
+      "changePct": -0.28
+    },
+    {
+      "date": "2026-12-17",
+      "close": 59765.96,
+      "change": 1732.85,
+      "changePct": 2.99
+    },
+    {
+      "date": "2026-12-18",
+      "close": 60482.35,
+      "change": 716.39,
+      "changePct": 1.2
     }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "台指期外資淨空單",
   "symbol": "TX_FOREIGN_NET_SHORT",
   "unit": "口",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-02",
@@ -1378,6 +1378,30 @@
       "close": 91932,
       "change": -4721,
       "changePct": -4.88
+    },
+    {
+      "date": "2026-12-15",
+      "close": 93429,
+      "change": 1497,
+      "changePct": 1.63
+    },
+    {
+      "date": "2026-12-16",
+      "close": 99571,
+      "change": 6142,
+      "changePct": 6.57
+    },
+    {
+      "date": "2026-12-17",
+      "close": 101935,
+      "change": 2364,
+      "changePct": 2.37
+    },
+    {
+      "date": "2026-12-18",
+      "close": 104631,
+      "change": 2696,
+      "changePct": 2.64
     }
   ]
 }

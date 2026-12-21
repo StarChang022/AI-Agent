@@ -2,7 +2,7 @@
   "region": "CN",
   "name": "上證指數 SSE",
   "symbol": "000001.SS",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-05",
@@ -1374,8 +1374,32 @@
     },
     {
       "date": "2026-12-14",
-      "close": 3632.59,
-      "change": 3.49,
+      "close": 3632.58,
+      "change": 3.48,
+      "changePct": 0.1
+    },
+    {
+      "date": "2026-12-15",
+      "close": 3627.56,
+      "change": -5.02,
+      "changePct": -0.14
+    },
+    {
+      "date": "2026-12-16",
+      "close": 3622.14,
+      "change": -5.42,
+      "changePct": -0.15
+    },
+    {
+      "date": "2026-12-17",
+      "close": 3616.04,
+      "change": -6.1,
+      "changePct": -0.17
+    },
+    {
+      "date": "2026-12-18",
+      "close": 3619.74,
+      "change": 3.7,
       "changePct": 0.1
     }
   ]

@@ -3,7 +3,7 @@
   "name": "美股 VIX 恐慌指數",
   "symbol": "^VIX",
   "unit": "pt",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-02",
@@ -1450,6 +1450,36 @@
       "close": 23.25,
       "change": -2.98,
       "changePct": -11.36
+    },
+    {
+      "date": "2026-12-14",
+      "close": 24.61,
+      "change": 1.36,
+      "changePct": 5.85
+    },
+    {
+      "date": "2026-12-15",
+      "close": 25.4,
+      "change": 0.79,
+      "changePct": 3.21
+    },
+    {
+      "date": "2026-12-16",
+      "close": 23.77,
+      "change": -1.63,
+      "changePct": -6.42
+    },
+    {
+      "date": "2026-12-17",
+      "close": 20.38,
+      "change": -3.39,
+      "changePct": -14.26
+    },
+    {
+      "date": "2026-12-18",
+      "close": 17.39,
+      "change": -2.99,
+      "changePct": -14.67
     }
   ]
 }

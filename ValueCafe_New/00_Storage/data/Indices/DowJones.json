@@ -2,7 +2,7 @@
   "region": "US",
   "name": "道瓊指數 DowJones",
   "symbol": "^DJI",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-18",
   "data": [
     {
       "date": "2026-01-02",
@@ -1431,6 +1431,36 @@
       "close": 48993.88,
       "change": -154.71,
       "changePct": -0.31
+    },
+    {
+      "date": "2026-12-14",
+      "close": 48499.55,
+      "change": -494.33,
+      "changePct": -1.01
+    },
+    {
+      "date": "2026-12-15",
+      "close": 47713.51,
+      "change": -786.04,
+      "changePct": -1.62
+    },
+    {
+      "date": "2026-12-16",
+      "close": 47916.42,
+      "change": 202.91,
+      "changePct": 0.43
+    },
+    {
+      "date": "2026-12-17",
+      "close": 48973.79,
+      "change": 1057.37,
+      "changePct": 2.21
+    },
+    {
+      "date": "2026-12-18",
+      "close": 49574.63,
+      "change": 600.84,
+      "changePct": 1.23
     }
   ]
 }
