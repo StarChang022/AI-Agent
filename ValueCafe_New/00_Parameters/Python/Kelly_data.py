@@ -4,7 +4,7 @@
 台股雙層式修正凱利計算引擎 (Kelly_data.py)
 ──────────────────────────────────────────────────────────────────────────────────
 依據：
-  ValueCafe_New/00_Resoureces/John-Larry-Kelly.md
+  ValueCafe_New/00_Resoureces/John-Larry-Kelly/Kelly-Criterion.md
 
 功能說明：
   1. 讀取大盤指數、個股交易／營收／財報、跨資產市場情緒、目前持股與歷史交易明細。

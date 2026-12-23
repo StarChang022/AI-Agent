@@ -12,7 +12,7 @@
 
 # 檔案
 
-- **知識理論** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/ValueCafe_New/00_Resoureces/John-Larry-Kelly.md]]
+- **知識理論** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/ValueCafe_New/00_Resoureces/John-Larry-Kelly/Kelly-Criterion.md]]
 - **凱利數據** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/ValueCafe_New/00_Storage/Kelly_data.md]]
 - **今日股市情報** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/ValueCafe_New/00_Storage/Intelligence.md]]
 - **報告產出** : [[Users/starchang/Documents/CloudFolder/GitHub/AI-Agent/ValueCafe_New/00_Storage/Kelly.md]]
