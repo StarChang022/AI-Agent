@@ -8,8 +8,6 @@
 > 1. **第一層（總體局勢 $\rightarrow$ 整體資金使用比例 $F_{\text{total}}$）**：評估大盤技術結構、跨資產總經壓力（VIX、期貨空單、匯率、美債殖利率）與短期波動率突變，決定**「手頭總資金最多可投入台股幾 %、必須保留幾 % 現金」**。
 > 2. **第二層（個股狀況 $\rightarrow$ 個股資金使用比例 $f_{\text{final}, i}$）**：評估個股趨勢、波動收斂、法人資券籌碼、營收財報現金流與含跳空緩衝之真實停損距離，決定**「單一股票應分配總資金的幾 %」**，並自動收斂於整體資金水位與產業集中度上限之內。
 
----
-
 ## 1. 本理論與「正統凱利公式」的本質差異
 
 在將凱利公式應用於台股之前，必須先釐清一個關鍵事實：**如果把教科書上的「正統凱利公式（Orthodox Kelly Criterion）」原封不動套用到台股，投資人幾乎必然會在一次市況轉換或隔夜跳空中遭遇毀滅性回撤，甚至破產。**
@@ -36,8 +34,6 @@
 - **前提四（忽略過程回撤痛苦）**：正統全凱利僅追求無限次重複後的終端中位數財富最大，完全不在乎過程波動——在全凱利下注下，投資人有 **$50\%$ 的機率遭遇 $-50\%$ 腰斬回撤**，有 **$1/3$ 的機率遭遇 $-67\%$ 回撤**。
 - **前提五（無摩擦與無限分割）**：忽略高額交易稅費、滑價與流動性枯竭鎖死的市場微觀限制。
 
----
-
 ### 1.2 正統凱利直接套用台股的四大崩潰陷阱
 
 台灣股市是典型的**「淺碟型、外資導向、科技硬體高度集中且受美股夜盤支配」**的新興／成熟混合市場，直接套用正統凱利會觸發四大陷阱：
@@ -57,8 +53,6 @@
 #### 陷阱四：僵化停損上限 vs. 台股高波動 V 轉特性
 台股中小型電子股與千金股日常波動極大（單日振幅常達 $5\% \sim 9\%$）。若為防範大賠而設定僵化的「近 10 日低點距離現價 $> 8\%$ 一律買 $0$ 股」死規則，每當台股經歷一次千點急殺洗盤，之後整整兩週內全市場所有優質強勢股都會因「10 天前那根恐慌下影線太遠」而被系統全面鎖死，錯失台股最肥美的急跌後 V 轉主升段。
 
----
-
 ### 1.3 正統凱利公式 vs. 本系統「台股雙層修正凱利體系」對照總表
 
 本理論保留了凱利與索普最核心的數學靈魂——**「無正期望值絕不下注」、「倉位與統計優勢成正比」、「倉位與波動率變異數 $\sigma^2$ 成反比」**，但將其改造為具備機構級防禦力的**「總體水位封頂 ＋ 分段遞減分數凱利 ＋ 跳空緩衝分母」**混合架構：
@@ -72,8 +66,6 @@
 | **倉位反推分母 $a$** | 直接除以名目停損幅度：$f^* = r^* / a$ | 除以**含稅費與隔夜跳空緩衝之有效分母**：$a_{\text{eff}} = \max(4.5\%, a_{\text{nom}} + 0.25\text{ATR}\%)$ | 從數學根源杜絕「停損設太窄 $\rightarrow$ 買進倉位暴增 $\rightarrow$ 隔夜跳空穿價重傷」 |
 | **寬波動個股處理** | 無限制（或舊版 $>8\%$ 一刀切歸零拒買） | **三段式動態波動縮倉**：$\le 8.5\%$ 正常；$8.5\% \sim 12.5\%$ 限高分股按 $(8.5\%/a)^2$ 縮倉；$>12.5\%$ 拒買 | 兼顧本金保護與台股大震盪後的強勢股 V 轉上車彈性 |
 | **資訊呈現方式** | 輸出原始複雜機率與最佳化參數 | **運算層與呈現層分離**：後台嚴格跑封閉公式，前台僅給投資人乾淨的資金比例 `%` 與行動價位 | 剔除虛擬期望值與工程算式干擾，直接指導實際資金分配與下單 |
-
----
 
 ## 2. 數據輸入架構與台股微觀結構前處理規範
 
@@ -93,9 +85,7 @@
 2. **個股三大基礎數據（決定第二層 $f_{\text{final}, i}$）**：
    - **個股日 K 與籌碼**（`{StockID}_daily.csv`）：開盤 $O_t$、最高 $H_t$、最低 $L_t$、收盤 $C_t$、成交量 $V_t$（張）、外資 $F_{\text{for},t}$、投信 $F_{\text{trust},t}$、法人合計 $F_{\text{inst},t}$、融資餘額 $M_t$、券資比 $\text{SR}_t$（%）、本益比 $\text{PE}_t$、均線 $\text{MA}_{5\sim 240,t}$、均量 $\text{MV}_{5\sim 20,t}$。
    - **個股月營收**（`{StockID}_monthly.csv`）：最新已公布月份營收年增率 $g_{\text{rev},t}$ 與前月營收年增率 $g_{\text{rev},t-1}$。
-   - **個股季財報**（`{StockID}_quarterly.csv`）：單季 $\text{EPS}_q$、股東權益報酬率 $\text{ROE}_q$、營業利益率 $\text{OPM}_q$、負債率、營業活動現金流 $\text{OCF}_q$、應收帳款淨額 $\text{AR}_q$、存貨 $\text{INV}_q$、流動資產 $\text{CA}_q$，以及**現金股利、股票股利與除權息日期**。
-
----
+   - **個股季財報**（`{StockID}_quarterly.csv`）：單季 $\text{EPS}_q$、股東權益報酬率 $\text{ROE}_q$、營業利益率 $\text{OPM}_q$、負債率、營業收入 $\text{Rev}_q$、營業利益 $\text{OP}_q$、稅前淨利 $\text{EBT}_q$、稅後淨利 $\text{NI}_q$、權益總額 $\text{EQ}_q$、營業活動現金流 $\text{OCF}_q$、應收帳款淨額 $\text{AR}_q$、存貨 $\text{INV}_q$、流動資產 $\text{CA}_q$，以及**現金股利、股票股利與除權息日期**。
 
 ### 2.2 台股微觀結構四項強制前處理
 
@@ -106,9 +96,11 @@
 
 #### 2. 台股交易摩擦成本率（$c_{\text{fric}}$）與最小跳動檔位（$\text{Tick}$）
 - **單筆來回摩擦成本率 $c_{\text{fric}}$**：含買賣雙邊手續費（法定 $0.1425\% \times$ 折扣係數 $d_{\text{disc}}$）、賣出證交稅 $r_{\text{tax}}$（普通股 $0.30\%$、股票型 ETF $0.10\%$）及進出各 1 檔滑價。在無指定特殊券商折扣之標準評估下，台股普通股統一採用保守常數基準 **$c_{\text{fric}} = 0.585\%$**（即 $0.00585$；單邊買進摩擦取 $c_{\text{fric, buy}} = 0.1425\%$）；ETF 則取 **$c_{\text{fric, ETF}} = 0.385\%$**。
-- **台股法定 6 級最小跳動單位 $\text{Tick}(P)$**：
+- **台股法定 6 級最小跳動單位 $\text{Tick}(P)$ 與跨價格邊界進退檔函數**：
   $$\text{Tick}(P) = \begin{cases} 0.01, & P < 10 \\ 0.05, & 10 \le P < 50 \\ 0.10, & 50 \le P < 100 \\ 0.50, & 100 \le P < 500 \\ 1.00, & 500 \le P < 1000 \\ 5.00, & P \ge 1000 \end{cases}$$
-  進場突破價與保本價一律向上取合法檔位 $\text{RoundTick}_{\uparrow}(P)$；結構停損防守價一律向下取合法檔位 $\text{RoundTick}_{\downarrow}(P)$。
+  進場突破價與保本價一律向上取合法檔位 $\text{RoundTick}_{\uparrow}(P)$；結構停損防守價一律向下取合法檔位 $\text{RoundTick}_{\downarrow}(P)$。此外，針對 `10 / 50 / 100 / 500 / 1000` 元整數關卡上下兩側 Tick 不同之特性，定義**跨邊界精確進退 1 檔函數**：
+  - **向上進 1 檔 $\text{NextTickUp}(P)$**：設 $P' = \text{RoundTick}_{\uparrow}(P)$，回傳 $P' + \text{Tick}(P')$（例如 $P = 100.0 \implies 100.5$；$P = 1000.0 \implies 1005.0$）。
+  - **向下退 1 檔 $\text{NextTickDown}(P)$**：設 $P' = \text{RoundTick}_{\downarrow}(P)$；若 $P' \in \{10, 50, 100, 500, 1000\}$ 整數邊界，減去**下一個較低級距之 Tick**（即 $1000 \rightarrow 999.0$、$500 \rightarrow 499.5$、$100 \rightarrow 99.9$、$50 \rightarrow 49.95$、$10 \rightarrow 9.99$），其餘價位回傳 $P' - \text{Tick}(P')$。
 
 #### 3. 除權息跳空缺口防誤判校正（Ex-Dividend Gap Adjustment）
 台股每年 6～9 月及季配息股除息當日，股價會因配發現金股利 $D_{\text{cash}}$ 與股票股利 $D_{\text{stock}}$（每千股無償配發股數對應之除權率 $r_{\text{stock}} = D_{\text{stock}} / 10$）自然下調。若未還原，系統極易將「除息蒸發點數」誤判為「長黑跌破均線或觸發硬停損」：
@@ -119,8 +111,6 @@
 #### 4. 融資融券與季財報時差防呆
 - 證交所融資融券於每日晚間 `20:30～21:00` 公布。若盤後執行時當日融資餘額 $M_t$ 顯示為 `0` 或缺值，自動回溯選取最近一筆 $M_{t^*} > 0$ 之有效交易日 $t^*$，並以 $t^* - 5$ 計算近 5 日融資變化 $\Delta M_5 = M_{t^*} - M_{t^*-5}$。
 - 季財報若最新季度欄位為 `-`（尚未公告），自動向後選取**第一筆已公告完整季度**作為最新季 $q$，並往前推 4 個季度作為去年同季 $q-4$。
-
----
 
 ## 3. 第一層引擎：考量總體局勢後對「整體資金使用比例（$F_{\text{total}}$）」的計算
 
@@ -140,8 +130,6 @@ flowchart LR
     F --> G["最低保留現金比例 100% - F_total<br/>帳戶總在險風險上限 H_max"]
 ```
 
----
-
 ### 3.1 台股內生技術與市場廣度計數（$S_{\text{tech}} \in [-5, +6]$）
 
 以加權指數（`TAIEX`）收盤價 $I_t$ 與均線為主、櫃買指數（`TPEx`）與三大法人現貨買賣超 $F_{I,t}$ 為輔，計算四項子分數：
@@ -157,8 +145,6 @@ flowchart LR
 
 加總得出台股內生技術計數：
 $$S_{\text{tech}} = m_1 + m_2 + m_3 + m_4 \quad \in [-5, +6]$$
-
----
 
 ### 3.2 跨資產總經與期貨匯率壓力計數（$S_{\text{macro}} \in [-4.0, +1.5]$）
 
@@ -184,8 +170,6 @@ $$S_{\text{tech}} = m_1 + m_2 + m_3 + m_4 \quad \in [-5, +6]$$
 將上述兩大維度合成，得出**總體局勢綜合總分（$S_{\text{total}}$）**：
 $$S_{\text{macro}} = e_1 + e_2 + e_3 + e_4, \qquad S_{\text{total}} = S_{\text{tech}} + S_{\text{macro}} \quad \in [-9.0, +7.5]$$
 
----
-
 ### 3.3 連續凱利波動率膨脹與單日暴跌即時煞車乘數（$\kappa_{\text{vol}}$）
 
 依據默頓連續時間凱利公式 $f^* \propto 1/\sigma^2$，當大盤短期振幅急劇放大，或當日出現重挫長黑時，即便均線分數 $S_{\text{tech}}$ 尚在正值區間，也必須**即刻壓縮整體持股上限**，消除均線指標在崩盤第一天的遲鈍盲點：
@@ -196,15 +180,13 @@ $$S_{\text{macro}} = e_1 + e_2 + e_3 + e_4, \qquad S_{\text{total}} = S_{\text{t
    *(當近期波動未超過常態 $1.15$ 倍時為 $1.00$；若短期波動暴增為常態 $2$ 倍，$\kappa_{\text{atr}}$ 自動壓縮至 $0.45$)*。
 
 2. **單日急殺衝擊煞車乘數（$\kappa_{\text{shock}}$）**：
-   檢驗當日是否發生「長黑破線或外資狂倒貨」之急性結構破壞：
+   檢驗當日是否發生「長黑破線或外資狂倒貨」之急性結構破壞（隨大盤 20 日平均成交金額 $\text{MV}_{20,\text{TAIEX}}$［單位：億元］動態縮放門檻，兼顧低量期與兆元成交量時代）：
    - **條件 A**：加權指數或櫃買指數單日跌幅 $\le -2.0\%$，且當日收盤跌破 5 日均線（$\text{MA}_{5,t}$）；
-   - **條件 B**：外資單日現貨賣超金額達 $350\text{ 億元}$ 以上（即 `TAIEX_daily.csv` 外資欄位 $\le -35,000,000\text{ 千元}$）。
+   - **條件 B**：外資單日現貨賣超金額達 $\max\!\big(350\text{ 億元},\; 0.055 \times \text{MV}_{20,\text{TAIEX}}\big)$ 以上（即 `TAIEX_daily.csv` 外資欄位［單位：千元］$\le -\max(3.5\times 10^7,\; 5.5\times 10^3 \times \text{MV}_{20,\text{TAIEX}})$）。
    $$\kappa_{\text{shock}} = \begin{cases} 0.60, & \text{若條件 A 與條件 B 同時觸發（爆量急殺，強制降檔四成）} \\ 0.75, & \text{若僅觸發條件 A 或條件 B 其中一項（短線轉弱警戒）} \\ 1.00, & \text{均未觸發} \end{cases}$$
 
 3. **合成總體波動煞車乘數（$\kappa_{\text{vol}}$）**：
    $$\kappa_{\text{vol}} = \min\big(\kappa_{\text{atr}}, \; \kappa_{\text{shock}}\big) \quad \in [0.45, 1.00]$$
-
----
 
 ### 3.4 導出「整體資金建議使用比例（$F_{\text{total}}$）」與總風險額度（$H_{\max}$）
 
@@ -214,7 +196,7 @@ $$S_{\text{macro}} = e_1 + e_2 + e_3 + e_4, \qquad S_{\text{total}} = S_{\text{t
 $$F_{\text{base}}(S_{\text{total}}) = \begin{cases} 0.0\%, & \text{若 } S_{\text{total}} < -2.5 \text{（🔴 系統性空頭避險期：全面空手）} \\[6pt] 15.0\% + 8.0\% \times (S_{\text{total}} + 2.5), & \text{若 } -2.5 \le S_{\text{total}} < 0.0 \text{（🟠 逆風防禦期：基準水位 } 15\% \sim 35\%\text{）} \\[6pt] 35.0\% + 10.0\% \times S_{\text{total}}, & \text{若 } 0.0 \le S_{\text{total}} < +3.0 \text{（🟡 震盪選股期：基準水位 } 35\% \sim 65\%\text{）} \\[6pt] \min\Big(90.0\%, \; 65.0\% + 6.25\% \times (S_{\text{total}} - 3.0)\Big), & \text{若 } S_{\text{total}} \ge +3.0 \text{（🟢 順風攻擊期：基準水位 } 65\% \sim 90\%\text{）} \end{cases}$$
 
 #### 步驟 2：套用波動煞車與帳戶斷路器，得出最終「整體資金使用比例（$F_{\text{total}}$）」
-設帳戶回撤斷路器乘數為 $\kappa_{\text{dd}}$（**全市場客觀評估模式下固定取 $\kappa_{\text{dd}} = 1.00$**；若代入個人帳戶淨值紀錄，當帳戶自歷史峰值回撤達 $8\% \le \text{DD}_t < 12\%$ 或連敗 $2$ 筆時取 $0.50$，回撤 $\ge 12\%$ 或連敗 $\ge 3$ 筆時取 $0.00$）：
+設帳戶回撤斷路器乘數為 $\kappa_{\text{dd}}$（**全市場客觀評估模式下固定取 $\kappa_{\text{dd}} = 1.00$**；若代入個人帳戶淨值紀錄，當帳戶自歷史峰值回撤達 $8\% \le \text{DD}_t < 12\%$ 或有效連敗 $2$ 筆時取 $0.50$，回撤 $\ge 12\%$ 或有效連敗 $\ge 3$ 筆時取 $0.00$。**有效連敗定義**：僅實質已實現淨虧損 $\le -0.25R$ 之平倉單計為 1 次敗績；已上移保本後因微小滑價在 $(-0.25R, +0.25R)$ 區間摩擦出場之保本單不計入連敗、亦不重置先前連敗計數；實質獲利 $\ge +0.25R$ 則將連敗計數歸零）：
 
 $$F_{\text{total}} = \text{round}\!\Big(F_{\text{base}}(S_{\text{total}}) \times \kappa_{\text{vol}} \times \kappa_{\text{dd}}, \; 0.1\%\Big)$$
 $$F_{\text{cash, min}} = 100.0\% - F_{\text{total}}$$
@@ -239,8 +221,6 @@ $$F_{\text{cash, min}} = 100.0\% - F_{\text{total}}$$
 | **🔴 系統避險期** | $< -2.5$ | **$0\%$（全面空手）** | **$100\%$** | **$0.00\%$** | 期望值全面轉負，嚴禁任何新買進，既有未保本持股逢反彈優先撤離 |
 | *(註：暴跌日強制降級)* | *任意正分但觸發單日暴跌煞車* | *乘上 $\kappa_{\text{vol}} \in [0.45, 0.75]$* | *自動拉高現金* | *同步等比壓縮* | *即便 $S_{\text{total}} \ge +3$，當日燈號強制標記為 **🟡 高波降載警戒*** |
 
----
-
 ## 4. 第二層引擎：考量個股狀況後對「個股資金使用比例（$f_{\text{final}, i}$）」的計算
 
 > [!NOTE]
@@ -257,27 +237,23 @@ flowchart TD
     G4 --> G5["步驟 4.6：雙層聯動正規化收斂<br/>受同族群上限 40% 與整體資金上限 F_total 約束 → f_final,i"]
 ```
 
----
-
 ### 4.1 外生非模型風險一票否決閘門（Survival Gate）
 
-技術指標與凱利公式無法防禦流動性鎖死與財務造假。凡目標個股 $i$ 觸發以下三項條件之一，無條件令個股資金使用比例 **$f_{\text{raw}, i} = 0.0\%$**（既有持股則觸發 P0 優先清倉）：
+技術指標與凱利公式無法防禦流動性鎖死與財務造假。凡目標個股 $i$ 觸發以下三項條件之一，無條件令個股資金使用比例 **$f_{\text{raw}, i} = 0.0\%$**（既有持股若觸發財報惡化、全額交割或利多巨量長黑則觸發 P0 優先清倉）：
 
-1. **流動性與交易制度否決（$\text{Reject}_{\text{liq}}$）**：
+1. **流動性、交易制度與個股事件前夕否決（$\text{Reject}_{\text{liq}}$）**：
    - 近 20 日均量低於 500 張且近 20 日日均成交金額低於 5,000 萬元（排除高價千金股張數少但成交額充沛之誤殺）；
-   - 列為全額交割股，或當日開盤即無量跌停鎖死（$H_t = L_t \land \frac{C_t - C_{t-1}}{C_{t-1}} \le -9.5\%$）；
-   - 列為證交所／櫃買中心「分盤處置交易股（關禁閉）」時，**新開倉一律否決**（既有獲利持股不強制砍倉，但嚴禁加碼）。
-   $$\text{Reject}_{\text{liq}} \iff \Big(\text{MV}_{20,t} < 500 \land \text{MV}_{20,t} \times 1000 \times C_t < 5\times 10^7\Big) \lor \Big(\text{全額交割／新倉處置股}\Big) \lor \Big(H_t = L_t \land \frac{C_t - C_{t-1}}{C_{t-1}} \le -9.5\%\Big)$$
+   - 列為全額交割股（變更交易方法）、管理股票，或當日開盤即無量跌停鎖死（$H_t = L_t \land \frac{C_t - C_{t-1}}{C_{t-1}} \le -9.5\%$）；
+   - **新開倉處置與重大事件避險**：列為證交所／櫃買中心「分盤處置交易股（關禁閉）」、已遭公告「處置預告（再達注意標準即入處置）」之高危注意股，或**未來 2 個交易日內即將除權息、召開重大法說會／公布財報**時，**新開倉一律否決**（既有獲利持股不強制砍倉，但嚴禁於事件前加碼）。
+   $$\text{Reject}_{\text{liq}} \iff \Big(\text{MV}_{20,t} < 500 \land \text{MV}_{20,t} \times 1000 \times C_t < 5\times 10^7\Big) \lor \Big(\text{全額交割／新倉處置或預告處置／新倉前 2 日除權息法說}\Big) \lor \Big(H_t = L_t \land \frac{C_t - C_{t-1}}{C_{t-1}} \le -9.5\%\Big)$$
 
-2. **財報現金流與假帳地雷否決（$\text{Reject}_{\text{fraud}}$）**：
-   讀取 `{StockID}_quarterly.csv` 最新兩季數據。一般產業（非 `28xx` 金融保險業）若帳面獲利但**連續兩季營業活動現金流（$\text{OCF}$）為負且應收帳款加存貨佔流動資產比高達 $75\%$ 以上**（典型塞貨虛增營收特徵），或**連續兩季虧損且負債率 $\ge 70\%$**，一票否決：
-   $$\text{Reject}_{\text{fraud}} \iff \Big(\text{OCF}_q < 0 \land \text{OCF}_{q-1} < 0 \land \frac{\text{AR}_q + \text{INV}_q}{\text{CA}_q} \ge 0.75\Big) \lor \Big(\text{EPS}_q < 0 \land \text{EPS}_{q-1} < 0 \land \text{負債率}_q \ge 70\%\Big)$$
+2. **財報現金流與假帳塞貨地雷否決（$\text{Reject}_{\text{fraud}}$）**：
+   讀取 `{StockID}_quarterly.csv` 最新數據。一般產業（非 `28xx` 金融保險業）若**連續兩季虧損且負債率 $\ge 70\%$**，或帳面獲利但**連續兩季營業活動現金流（$\text{OCF}$）為負、應收帳款加存貨佔流動資產比 $\ge 75\%$，且非高速成長擴產備料所致**（即應收加存貨年增率 $g_{\text{wc},q}$ 超越季營收年增率 $g_{\text{qrev},q}$ 達 $20$ 個百分點以上，或近月營收年增率 $g_{\text{rev},t} < 20\%$，或營業利益率較去年同期衰退 $\text{OPM}_q < \text{OPM}_{q-4}$），判定為高風險塞貨地雷一票否決（避免誤殺營收翻倍且獲利率擴張之 AI 伺服器／ASIC 高成長備料龍頭）：
+   $$\text{Reject}_{\text{fraud}} \iff \Big(\text{OCF}_q < 0 \land \text{OCF}_{q-1} < 0 \land \frac{\text{AR}_q + \text{INV}_q}{\text{CA}_q} \ge 0.75 \land \big(g_{\text{wc},q} > g_{\text{qrev},q} + 0.20 \lor g_{\text{rev},t} < 20.0\% \lor \text{OPM}_q < \text{OPM}_{q-4}\big)\Big) \lor \Big(\text{EPS}_q < 0 \land \text{EPS}_{q-1} < 0 \land \text{負債率}_q \ge 70\%\Big)$$
    *(註：`28xx` 金融保險業不適用存貨與營業現金流指標，改以連續兩季 $\text{EPS}_q < 0$ 為否決條件)*。
 
 3. **微觀結構利多出貨否決（$\text{Reject}_{\text{micro}}$）**：
    個股發布重大營收／財報／題材利多，當日卻爆出 $V_t \ge 2.5 \cdot \text{MV}_{20,t}$ 巨量長黑（實體黑 K 跌幅 $\frac{O_t - C_t}{C_{t-1}} \ge 5.0\%$）且收盤直接貫破月線 $\text{MA}_{20,t}$。
-
----
 
 ### 4.2 個股四維結構評分（$S_{\text{stock}, i} \in [0, 100]$）與索普真實計數（$TC_i$）
 
@@ -316,24 +292,22 @@ $$S_{\text{vol}} = s_{v1} + s_{v2}$$
 $$S_{\text{chip}} = s_{c1} + s_{c2} + s_{c3}$$
 
 #### 維度四：基本面催化與估值品質分（$S_{\text{fund}} \in [0, 24]$）
-讀取月營收年增率 $g_{\text{rev},t}, g_{\text{rev},t-1}$、最新有效季報 $\text{EPS}_q, \text{EPS}_{q-4}, \text{OPM}_q, \text{OPM}_{q-4}, \text{ROE}_q$ 與日 K 本益比 $\text{PE}_t$：
+讀取月營收年增率 $g_{\text{rev},t}, g_{\text{rev},t-1}$、最新有效季報 $\text{EPS}_q, \text{EPS}_{q-4}, \text{OPM}_q, \text{OPM}_{q-4}, \text{OP}_q, \text{EBT}_q, \text{NI}_q, \text{EQ}_q, \text{ROE}_q$ 與日 K 本益比 $\text{PE}_t$。先定義**本業獲利純度指標 $\mathbb{I}_{\text{core}}$**（排除靠處分資產／匯兌等一次性業外收益灌水 EPS 與壓低本益比的假成長股）：一般產業取 $\mathbb{I}_{\text{core}} = \mathbb{I}\!\big(\text{OP}_q > 0 \land \frac{\text{OP}_q}{\max(\text{EBT}_q,\, 1)} \ge 0.60\big)$；`28xx` 金融保險業（無營業利益欄位）固定取 $\mathbb{I}_{\text{core}} = 1$。另針對季報 CSV 中 `28xx` 金融股 `ROE` 欄位顯示為 `-` 之情形，自動以同表 `稅後淨利 / 權益總額` 補算有效單季股東權益報酬率 $\widetilde{\text{ROE}}_q = \frac{\text{NI}_q}{\text{EQ}_q} \times 100\%$（一般產業直接讀取 $\widetilde{\text{ROE}}_q = \text{ROE}_q$）：
 1. **月營收高成長與加速度（$0 \sim 8$ 分）**：
    $$s_{f1} = 5 \cdot \mathbb{I}(g_{\text{rev},t} \ge 15.0\%) + 3 \cdot \mathbb{I}\big(g_{\text{rev},t} - g_{\text{rev},t-1} \ge 5.0\% \lor (g_{\text{rev},t} > 0 \land g_{\text{rev},t-1} < 0)\big)$$
-2. **單季 EPS 年增動能（$0 \sim 6$ 分）**：設 $\text{YoY}_{\text{EPS}} = \frac{\text{EPS}_q - \text{EPS}_{q-4}}{|\text{EPS}_{q-4}| + 10^{-6}}$，
-   $$s_{f2} = 6 \cdot \mathbb{I}\big(\text{EPS}_q > 0 \land (\text{YoY}_{\text{EPS}} \ge 15.0\% \lor \text{EPS}_{q-4} \le 0)\big) + 3 \cdot \mathbb{I}\big(\text{EPS}_q > 0 \land \text{EPS}_{q-4} > 0 \land 0 \le \text{YoY}_{\text{EPS}} < 15.0\%\big)$$
+2. **單季本業 EPS 年增動能（$0 \sim 6$ 分）**：設 $\text{YoY}_{\text{EPS}} = \frac{\text{EPS}_q - \text{EPS}_{q-4}}{|\text{EPS}_{q-4}| + 10^{-6}}$，須通過 $\mathbb{I}_{\text{core}} = 1$ 本業純度檢核方可計分：
+   $$s_{f2} = \mathbb{I}_{\text{core}} \cdot \Big[6 \cdot \mathbb{I}\big(\text{EPS}_q > 0 \land (\text{YoY}_{\text{EPS}} \ge 15.0\% \lor \text{EPS}_{q-4} \le 0)\big) + 3 \cdot \mathbb{I}\big(\text{EPS}_q > 0 \land \text{EPS}_{q-4} > 0 \land 0 \le \text{YoY}_{\text{EPS}} < 15.0\%\big)\Big]$$
 3. **本業營業利益率擴張（$0 \sim 6$ 分）**：
    $$s_{f3} = \begin{cases} 6 \cdot \mathbb{I}(\text{OPM}_q > \text{OPM}_{q-4} \land \text{OPM}_q > 0) + 3 \cdot \mathbb{I}(\text{OPM}_q \le \text{OPM}_{q-4} \land \text{OPM}_q \ge 10.0\%), & \text{一般產業} \\ 6 \cdot \mathbb{I}(\text{EPS}_q \ge \text{EPS}_{q-1} \land \text{EPS}_q > 0) + 3 \cdot \mathbb{I}(0 < \text{EPS}_q < \text{EPS}_{q-1}), & \text{金融保險業（無 OPM 欄位）} \end{cases}$$
 4. **ROE 獲利品質與本益比（PE）估值保護（$0 \sim 4$ 分）**：
-   防範高利率環境下無實質獲利支撐的純題材泡沫：
-   $$s_{f4} = 2 \cdot \mathbb{I}(\text{ROE}_q \ge 3.0\%) + 2 \cdot \mathbb{I}\!\left(0 < \text{PE}_t \le 35.0 \;\lor\; \left(\text{PE}_t > 35.0 \land \text{YoY}_{\text{EPS}} \ge 0.35 \land \frac{\text{PE}_t}{100 \cdot \text{YoY}_{\text{EPS}}} \le 1.20\right)\right)$$
+   設單季 ROE 門檻 $r_{\text{roe, min}}$ 於一般產業為 $3.0\%$、`28xx` 金融保險業為 $2.5\%$，並要求本益比評分通過 $\mathbb{I}_{\text{core}} = 1$ 防業外低 PE 陷阱：
+   $$s_{f4} = 2 \cdot \mathbb{I}(\widetilde{\text{ROE}}_q \ge r_{\text{roe, min}}) + 2 \cdot \mathbb{I}_{\text{core}} \cdot \mathbb{I}\!\left(0 < \text{PE}_t \le 35.0 \;\lor\; \left(\text{PE}_t > 35.0 \land \text{YoY}_{\text{EPS}} \ge 0.35 \land \frac{\text{PE}_t}{100 \cdot \text{YoY}_{\text{EPS}}} \le 1.20\right)\right)$$
 $$S_{\text{fund}} = s_{f1} + s_{f2} + s_{f3} + s_{f4}$$
 *(註：若評估標的為 `0050` 等指數型 ETF 無月營收與季財報，固定取中性值 $S_{\text{fund}} = 14$)*。
 
 #### 合成個股總分與索普真實計數（$TC_i$）
 將個股總分 $S_{\text{stock}, i} = S_{\text{trend}} + S_{\text{vol}} + S_{\text{chip}} + S_{\text{fund}} \in [0, 100]$（以 $50$ 分為中性基準）與第一層總體綜合總分 $S_{\text{total}}$ 合成：
 $$TC_i = \frac{S_{\text{stock}, i} - 50}{10} + 0.40 \times S_{\text{total}}$$
-
----
 
 ### 4.3 策略型態唯一優先判定樹與條件勝率（$p_i$）
 
@@ -349,9 +323,7 @@ $$p_i = \text{clip}\big(p_0 + 0.025 \times TC_i, \; p_{\min}, \; p_{\max}\big), 
 | **4** | **Setup B：強勢股拉回支撐買點** | 非 D/C/A，且中期趨勢向上（$C_t > \text{MA}_{60,t}$），股價自 20 日高點回檔測試支撐（$C_t < 0.97 \cdot H_{20,t}$） | **$50.0\%$** | $[35.0\%, 65.0\%]$ | $25.0\%$ |
 | **5** | **Setup N：季線下逆勢／無序整理** | 不滿足上述 1～4 之所有標的（如 $C_t \le \text{MA}_{60,t}$ 中期空頭排列） | **$35.0\%$** | $[20.0\%, 48.0\%]$ | **$0.0\%$** *(禁開新倉)* |
 
-*(註：若當日個股已一字鎖死漲停［$H_t = L_t \land \text{漲幅} \ge 9.5\%$］無法於次日平盤附近成交，基於不追高超過 $+3\%$ 原則，新開倉建議直接歸類為觀望待拉回)*。
-
----
+*(註 1：若當日個股已一字鎖死漲停［$H_t = L_t \land \text{漲幅} \ge 9.5\%$］無法於次日平盤附近成交，基於不追高超過 $+3\%$ 原則，新開倉建議直接歸類為觀望待拉回。註 2：**Setup C／A 隔日沖鎖漲停防禦**：若當日漲幅 $\ge 8.5\%$ 且盤後分點顯示知名隔日沖券商單日淨買超佔總成交量 $\ge 25\%$，次日早盤 `09:00–09:30` 禁止直接市價追買，須待 `09:30` 倒貨賣壓消化後仍穩守紅 K 實體上半部且未超出 $1.03 \times C_t$ 上限方准執行進場)*。
 
 ### 4.4 修正版價格定錨、分級波動停損與「防虛高」盈虧比（$B_i$）
 
@@ -365,7 +337,7 @@ $$p_i = \text{clip}\big(p_0 + 0.025 \times TC_i, \; p_{\min}, \; p_{\max}\big), 
   - **Setup C（催化突破）**：取突破長紅當日低點 $L_t$。
   - **Setup N（逆勢整理）**：取近 10 日最低價 $L_{10,t}$。
 - **ATR 防雜訊夾擠校正**：
-  令 $P_{\text{stop, raw}} = \text{RoundTick}_{\downarrow}(P_{\text{support}} - \text{Tick}(P_{\text{support}}))$，原始停損距離 $D_{\text{raw}} = P_{\text{entry}} - P_{\text{stop, raw}}$。為防止停損設在 $1.0 \times \text{ATR}_{14,t}$ 日常隨機洗盤雜訊內，核定停損價為：
+  呼叫 2.2 節跨邊界退檔函數令 $P_{\text{stop, raw}} = \text{NextTickDown}(\text{RoundTick}_{\downarrow}(P_{\text{support}}))$，原始停損距離 $D_{\text{raw}} = P_{\text{entry}} - P_{\text{stop, raw}}$。為防止停損設在 $1.0 \times \text{ATR}_{14,t}$ 日常隨機洗盤雜訊內，核定停損價為：
   $$P_{\text{stop}} = \text{RoundTick}_{\downarrow}\!\Big(P_{\text{entry}} - \max\big(1.0 \times \text{ATR}_{14,t}, \; D_{\text{raw}}\big)\Big)$$
 - **含稅費名目停損幅度（$a_{\text{nom}, i}$）**：
   $$a_{\text{nom}, i} = \frac{P_{\text{entry}} - P_{\text{stop}}}{P_{\text{entry}}} + c_{\text{fric}}$$
@@ -390,8 +362,6 @@ $$a_{\text{eff}, i} = \max\!\left(0.045, \; a_{\text{nom}, i} + 0.25 \times \fra
   $$P_{\text{target}, i} = \text{RoundTick}_{\uparrow}\!\Big(\min\big(\text{MA}_{60,t}, \; P_{\text{entry}} + 2.0 \times \text{ATR}_{14,t}\big)\Big)$$
 - **實質淨獲利幅度（$b_i$）、淨盈虧比（$B_i$）與單位風險期望值（$E[R_i]$）**：
   $$b_i = \max\!\left(0, \; \frac{P_{\text{target}, i} - P_{\text{entry}}}{P_{\text{entry}}} - c_{\text{fric}}\right), \qquad B_i = \frac{b_i}{a_{\text{nom}, i}}, \qquad E[R_i] = (p_i \times B_i) - q_i$$
-
----
 
 ### 4.5 分段凹函數分數凱利與原始個股資金比例（$f_{\text{raw}, i}$）
 
@@ -420,8 +390,6 @@ $$r_{\text{actual}, i} = \kappa_{\text{regime}} \times \kappa_{\text{dd}} \times
 將實戰風險預算除以含跳空緩衝的有效分母 $a_{\text{eff}, i}$，並受策略單檔市值硬上限 $f_{\max}$（見 4.3 節表，順應環境乘數動態縮放）約束：
 $$f_{\text{raw}, i} = \min\!\left(\frac{r_{\text{actual}, i}}{a_{\text{eff}, i}}, \; f_{\max} \times \max(0.50, \; \kappa_{\text{regime}})\right)$$
 
----
-
 ### 4.6 雙層聯動收斂：族群集中度與整體資金水位正規化（$f_{\text{final}, i}$）
 
 算出所有入選標的之 $f_{\text{raw}, i}$ 後，必須與第一層算出的**「整體資金使用比例上限 $F_{\text{total}}$」**及**「總在險風險上限 $H_{\max}$」**進行全域收斂，防止多檔個股加總超標：
@@ -446,8 +414,6 @@ $$f_{\text{raw}, i} = \min\!\left(\frac{r_{\text{actual}, i}}{a_{\text{eff}, i}}
      $$N_{\text{shares}, i} = \left\lfloor \frac{W_t \times f_{\text{final}, i}}{P_{\text{entry}, i} \times (1 + c_{\text{fric, buy}})} \right\rfloor$$
    - **核定買進張數（整張千股模式，適用於大額資金）**：$N_{\text{lots}, i} = \lfloor N_{\text{shares}, i} / 1000 \rfloor \times 1000$。
 
----
-
 ## 5. 既有部位動態管理：保本釋放、金字塔加碼與總水位降載法則
 
 若投資人已持有部位（買進均價 $P_{\text{cost}}$、初始停損價 $P_{\text{stop}, 0}$、初始含稅費停損幅度 $a_0 = \frac{P_{\text{cost}} - P_{\text{stop}, 0}}{P_{\text{cost}}} + c_{\text{fric}}$），後續每日持倉調整以**未實現淨風險倍數（$R_t$）**與**最新總體水位上限（$F_{\text{total}}$）**雙重導航：
@@ -455,7 +421,7 @@ $$f_{\text{raw}, i} = \min\!\left(\frac{r_{\text{actual}, i}}{a_{\text{eff}, i}}
 $$R_t = \frac{\left(\frac{C_t - P_{\text{cost}}}{P_{\text{cost}}}\right) - c_{\text{fric}}}{a_0}$$
 
 ### 5.1 保本上移與「風險熱度 vs. 資金水位」雙軌核算
-- **保本釋放觸發條件**：當未實現獲利達 **$R_t \ge +1.50R$**，強制將有效防守價上移至含稅費保本點之上：$P_{\text{stop, BE}} = \text{RoundTick}_{\uparrow}(P_{\text{cost}} \times (1 + c_{\text{fric}}))$。
+- **保本釋放觸發條件**：當未實現獲利達 **$R_t \ge +1.50R$**，強制將有效防守價上移至含稅費外加 1 檔滑價緩衝之保本點：$P_{\text{stop, BE}} = \text{NextTickUp}\!\big(\text{RoundTick}_{\uparrow}(P_{\text{cost}} \times (1 + c_{\text{fric}}))\big)$。
 - **雙軌核算鐵律**：
   1. 已上移保本之部位，其**未平倉在險資金歸零（$r_{\text{open}, i} = 0\%$）**，釋放出的 $H_{\max}$ 風險額度可供新標的承擔風險；
   2. **但該部位的股票市值仍實質佔用整體資金比例 $F_{\text{total}}$**！新開倉可用之剩餘總資金比例上限為 $\max(0, \; F_{\text{total}} - \sum_{\text{held}} f_{\text{held}, j})$，防止因多檔股票保本就不斷買到 $100\%$ 滿倉無現金，一旦遇到系統性跳空跌停仍會集體穿價受創。
@@ -471,7 +437,7 @@ $$R_t = \frac{\left(\frac{C_t - P_{\text{cost}}}{P_{\text{cost}}}\right) - c_{\t
 | 優先級 | 防線名稱 | 精確觸發條件 | 資金比例調整動作 |
 | :---: | :--- | :--- | :--- |
 | **P0** | **外生風險緊急撤離** | 觸發 4.1 節財報現金流惡化、重大利空或利多爆 $2.5\times$ 巨量長黑破月線 | 次日開盤 **$100\%$ 出清**（降至 $0\%$） |
-| **P1** | **初始／保本硬停損** | 盤中或收盤價跌破當前有效停損價 $C_t \le P_{\text{stop, active}}$ | 觸價即刻 **$100\%$ 出清**（嚴禁下移停損） |
+| **P1** | **初始／保本硬停損** | **盤中最低價**觸及當前有效停損價 $L_t \le P_{\text{stop, active}}$（與 P5 收盤確認嚴格區隔） | **盤中智慧單觸價範圍市價即刻 $100\%$ 出清**（嚴禁下移停損；若遇跌停鎖死無法成交，次日 `08:30:00` 盤前預掛跌停／市價單排第一順位出清） |
 | **P2** | **時間成本停損** | 持有滿 $6$ 個交易日，期間最高未達 $+0.5R$、當前 $|R_t| \le 0.3R$ 且 $TC_i < +1.0$ | 次日開盤 **$100\%$ 平倉**換股或轉現金 |
 | **P3** | **第一階段目標鎖利** | 獲利首度達 **$R_t \ge +2.50R$** 或觸及波段目標價 $P_{\text{target}, i}$ | **減碼 $50\%$ 部位**落袋，剩餘 $50\%$ 改守 10MA |
 | **P4** | **末升段 $\sigma^2$ 暴增縮倉** | 季線正乖離率 $\text{BIAS}_{60,t} \ge 40\%$，或高檔爆 $3.0\times$ 均量收長黑 K | 依 $f^* \propto 1/\sigma^2$ **主動減碼 $50\% \sim 100\%$** |
@@ -482,8 +448,6 @@ $$R_t = \frac{\left(\frac{C_t - P_{\text{cost}}}{P_{\text{cost}}}\right) - c_{\t
 1. 第一順位：帳面虧損中（$R_t < 0$）且真實計數 $TC_i$ 最低之弱勢股；
 2. 第二順位：單一持股佔比超過 $20\%$ 或高集中度電子族群中之跟漲股；
 3. 第三順位：已大幅獲利但波動率 $\text{ATR}$ 急劇放大之高 Beta 股。
-
----
 
 ## 6. 前後台資訊分離規範：哪些內容才該給投資人看？
 
@@ -521,8 +485,6 @@ $$R_t = \frac{\left(\frac{C_t - P_{\text{cost}}}{P_{\text{cost}}}\right) - c_{\t
    - 所有核定配置為 **`0.0%`（觀望）** 的觀察股，一律濃縮為一張簡表，依**「個股體質總分（0～100 分）」由高至低排序**：
    - 僅顯示：**股票名稱 ｜ 收盤價 ｜ 體質評分 ｜ 白話觀望原因**（如：`仍在季線下中期空頭`、`近期振幅過大停損逾 12.5%`、`一字鎖漲停不追高`、`營業現金流連兩季為負`）**｜ 後續轉買觀察條件**（僅針對 70 分以上高分潛力股提示「等量縮回測 XX 元且振幅收斂至 8.5% 內即可進場」）。
 
----
-
 ### 6.2 必須隱藏於後台（禁止出現在投資人主報告）的工程雜訊
 
 | 禁止出現於主報告之項目 | 為何不該給投資人看（認知干擾與實務危害） | 正確處理方式 |
@@ -532,8 +494,6 @@ $$R_t = \frac{\left(\frac{C_t - P_{\text{cost}}}{P_{\text{cost}}}\right) - c_{\t
 | **理論全凱利值（$r^* = 48\%$）** | 容易讓不熟悉分數凱利的投資人誤以為該重押 $48\%$ 資金 | 只呈現折減與風控收斂後的最終**「建議個股資金比例 `%`」**與**「單筆實質風險 `%`」** |
 | **工程師除錯代碼與無異常標記**<br>(`ERR_STOP_TOO_WIDE`、`Reject_fraud = False`) | 正常未踩雷的股票印出 `False` 純屬版面噪音；英文錯誤碼不直覺 | 平常完全隱藏；**唯有真正踩中財報或流動性地雷時**，才以醒目紅字白話警示 |
 
----
-
 ## 7. 完整端到端實戰演算範例
 
 以下透過兩個台股典型實戰場景，完整示範系統在後台如何從總體局勢一步步算出**「整體資金使用比例 $F_{\text{total}}$」**與**「個股資金使用比例 $f_{\text{final}, i}$」**，並轉化為前台給投資人看的精簡決策表。
@@ -542,7 +502,7 @@ $$R_t = \frac{\left(\frac{C_t - P_{\text{cost}}}{P_{\text{cost}}}\right) - c_{\t
 
 #### 【市場與個股客觀輸入數據】
 - **大盤與跨資產數據**：
-  - 加權指數單日重挫 `-2.57%` 收破 5MA，但仍高於上揚之 20MA 與 240MA、低於下彎之 60MA（$m_1 = 0, \; m_2 = +1, \; m_3 = +1$）；近 3 日法人合計仍為淨買超且櫃買站上 20MA（$m_4 = +1$）；惟當日外資現貨狂賣 `-412 億元`，且大盤 5 日 ATR 對 60 日 ATR 膨脹比 $\nu_{\text{mkt}} = 1.35$。
+  - 加權指數單日重挫 `-2.57%` 收破 5MA，但仍高於上揚之 20MA 與 240MA、低於下彎之 60MA（$m_1 = 0, \; m_2 = +1, \; m_3 = +1$）；近 3 日法人合計仍為淨買超且櫃買站上 20MA（$m_4 = +1$）；惟當日外資現貨狂賣 `-412 億元`（大盤 20 日均成交額 `7,000 億元`，動態門檻 $0.055 \times 7000 = 385\text{ 億元}$），且大盤 5 日 ATR 對 60 日 ATR 膨脹比 $\nu_{\text{mkt}} = 1.35$。
   - 美股 $\text{VIX} = 23.25$（高於 22 警戒線）；外資台指期淨空單高達 `96,000 口`（近 3 日回補 `6,500 口`）；新台幣近 5 日貶值 `+0.45%` 破 33 元；明晚將公布美國 CPI 重磅數據。
 - **候選個股數據**：
   - **個股 X（跌深弱勢矽晶圓股）**：收盤 `205 元`，遠低於下彎季線 `354 元`（60 日前高 `488 元`），$\text{ATR}_{14} = 20\text{ 元}$，近 10 日低點 `166 元`，法人大賣融資暴增，四維評分僅 $S_{\text{stock}, X} = 23\text{ 分}$。
@@ -553,7 +513,7 @@ $$R_t = \frac{\left(\frac{C_t - P_{\text{cost}}}{P_{\text{cost}}}\right) - c_{\t
    - 台股技術計數：$S_{\text{tech}} = 0 + 1 + 1 + 1 = +3.0$。
    - 跨資產總經計數：$e_1 = -0.5\text{ (VIX 23.25)}$、$e_2 = -1.0 + 0.5 = -0.5\text{ (空單 9.6 萬口但連三日回補)}$、$e_3 = -0.5\text{ (台幣急貶)}$、$e_4 = -0.5\text{ (CPI 前夕)} \implies S_{\text{macro}} = -2.0$。
    - 綜合總分：$S_{\text{total}} = +3.0 + (-2.0) = \mathbf{+1.0} \implies$ 基準水位 $F_{\text{base}} = 35.0\% + 10.0\% \times 1.0 = 45.0\%$。
-   - 波動與暴跌即時煞車：$\kappa_{\text{atr}} = (1.15 / 1.35)^{1.5} = 0.7867$；當日大盤跌逾 $2\%$ 破 5MA 且外資賣超逾 $350$ 億（雙條件觸發 $\kappa_{\text{shock}} = 0.60$）$\implies \kappa_{\text{vol}} = \min(0.7867, 0.60) = \mathbf{0.60}$。
+   - 波動與暴跌即時煞車：$\kappa_{\text{atr}} = (1.15 / 1.35)^{1.5} = 0.7867$；當日大盤跌逾 $2\%$ 破 5MA 且外資賣超 $412$ 億超越動態門檻 $385$ 億（雙條件觸發 $\kappa_{\text{shock}} = 0.60$）$\implies \kappa_{\text{vol}} = \min(0.7867, 0.60) = \mathbf{0.60}$。
    - **核定整體資金使用比例**：$F_{\text{total}} = 45.0\% \times 0.60 = \mathbf{27.0\%}$（**最低保留現金 $73.0\%$**）；總在險上限 $H_{\max} = 7.50\% \times (27.0 / 90.0) = \mathbf{2.25\%}$；環境單筆乘數 $\kappa_{\text{regime}} = 27.0\% / 70.0\% = \mathbf{0.3857}$。
 
 2. **第二層：計算個股資金使用比例 $f_{\text{final}, i}$**
@@ -565,8 +525,6 @@ $$R_t = \frac{\left(\frac{C_t - P_{\text{cost}}}{P_{\text{cost}}}\right) - c_{\t
      - 分段凹函數凱利風險：$r_{\text{kelly}, Y} = 0.90\% + 0.02 \times (47.34\% - 20.0\%) = 1.447\%$；套用總體與寬波乘數後，實戰單筆風險預算 $r_{\text{actual}, Y} = 0.3857 \times 1.00 \times 0.8473 \times 1.447\% = \mathbf{0.473\%}$。
      - 除以含隔夜跳空緩衝分母 $a_{\text{eff}, Y} = 9.234\% + 0.25 \times (360/4220) = \mathbf{11.367\%}$：
        $$f_{\text{final}, Y} = \frac{0.473\%}{11.367\%} \approx \mathbf{4.2\%} \quad (\le F_{\text{total}} \; 27.0\%)$$
-
----
 
 ### 7.2 情境 B：順風低波多頭期（驗證多檔強勢股入選時之族群與總水位正規化）
 
